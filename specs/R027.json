@@ -1,0 +1,36 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R027",
+ "title": "Why how you react to good news matters so much",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "phone",
+   "say": "Your reply to good news matters more.",
+   "data": {"lines": ["Their good news?", "Your reply", "matters more."], "accent": ["more."], "size": 96}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Your sister texts: I got the promotion! You type nice, and keep scrolling.",
+   "data": {"messages": [
+     {"from": "them", "text": "I GOT THE PROMOTION!!", "meta": "Sister, 6:40 PM"},
+     {"from": "me", "text": "nice", "meta": "6:52 PM"}]}},
+  {"role": "setup", "type": "split", "illustration": "desk",
+   "say": "Researchers sort these replies two ways: active or passive, building it up or shutting it down.",
+   "data": {"left": {"label": "Energy", "text": "Active or passive"},
+            "right": {"label": "Direction", "text": "Build up or shut down"}}},
+  {"role": "proof", "type": "stack", "illustration": "kitchen",
+   "say": "Anyway, dinner? Shuts it down. Longer hours, though? Finds the catch. Nice is kind but flat. Tell me everything is the reply linked to feeling closer.",
+   "data": {"items": ["\"Anyway, dinner?\"", "\"Longer hours, though?\"", "\"Nice.\"", "\"Tell me everything!\""],
+            "footer": "Only one builds closeness", "accent": ["closeness"]}},
+  {"role": "proof", "type": "split", "illustration": "calendar",
+   "say": "In a study of 79 dating couples, replies to good news were more tied to satisfaction and breakups two months later than replies to bad news.",
+   "data": {"left": {"label": "Bad-news replies", "text": "Less tied to the outcome"},
+            "right": {"label": "Good-news replies", "text": "More tied to staying together"}}},
+  {"role": "takeaway", "type": "question", "illustration": "kitchen",
+   "say": "Next time, ask one question about their news. Send this to the friend who replies with a thumbs up.",
+   "data": {"text": "What's one question you could ask about their news?", "accent": ["one question"],
+            "kicker": "Send to the friend who replies with a thumbs up", "size": 78}}
+ ],
+ "cover": {"headline": "Why your reply to good news matters so much", "accent": ["good news"], "sub": "It may matter more than bad news"}
+}
