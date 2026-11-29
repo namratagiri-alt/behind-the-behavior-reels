@@ -1,0 +1,119 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R063",
+ "title": "Why the first number in a salary talk matters",
+ "series": "The decision you didn't notice making",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "Whoever names a number first often wins.",
+   "data": {
+    "lines": [
+     "Who names",
+     "a number first",
+     "often wins."
+    ],
+    "accent": [
+     "first"
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "A recruiter texts: our budget for this role is around eight lakh. Suddenly, every number you consider starts near eight.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Our budget for this role is around 8 lakh.",
+      "meta": "Recruiter, 11:05 AM"
+     },
+     {
+      "from": "me",
+      "text": "Okay, maybe 9?",
+      "meta": "typing..."
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "axis",
+   "illustration": "desk",
+   "say": "That first number is an anchor. Research suggests we start from it and adjust, but often not far enough.",
+   "data": {
+    "ref": "8L",
+    "ref_frac": 0.3,
+    "ref_label": "Their first number",
+    "point": "9L",
+    "point_frac": 0.5,
+    "point_label": "Where your counter lands",
+    "gap_label": "short adjustment"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "A 2025 review of ninety negotiation studies found first offers strongly linked to the final deal.",
+   "data": {
+    "title": "First offer vs final deal",
+    "source": "Petrowsky et al. 2025, OBHDP",
+    "bars": [
+     {
+      "label": "Correlation, 53 effects",
+      "value": 0.62,
+      "display": "r = 0.62",
+      "hi": true
+     }
+    ],
+    "footer": "Strong link, not a guarantee"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "But in one set of experiments, the pull faded when the other person focused on their own target instead of the opening offer.",
+   "data": {
+    "left": {
+     "label": "Their offer",
+     "text": "Counter drifts toward it"
+    },
+    "right": {
+     "label": "Your target",
+     "text": "The pull faded"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Before the call, write down your researched range. Send this to the friend with an interview this week.",
+   "data": {
+    "text": "What's your number before they say theirs?",
+    "accent": [
+     "your number"
+    ],
+    "kicker": "Send to a friend with an interview this week",
+    "size": 78
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the first number in a salary talk matters",
+  "accent": [
+   "first number"
+  ],
+  "sub": "It quietly sets the range"
+ }
+}
