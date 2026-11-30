@@ -1,0 +1,132 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R084",
+ "title": "Why an early like makes a post seem better",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "One early upvote raised final ratings.",
+   "data": {
+    "lines": [
+     "One early upvote",
+     "raised final ratings."
+    ],
+    "accent": [
+     "one",
+     "upvote"
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Good news lands in the family WhatsApp group. The first reply says congrats. Then every reply does.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Got the new job!",
+      "meta": "Family group, 8:02 PM"
+     },
+     {
+      "from": "me",
+      "text": "Congrats!! So proud",
+      "meta": "8:03 PM"
+     },
+     {
+      "from": "them",
+      "text": "Congrats!",
+      "meta": "8:04 PM"
+     },
+     {
+      "from": "them",
+      "text": "Congratulations!!",
+      "meta": "8:05 PM"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "phone",
+   "say": "One explanation is herding. An early like tilts the next person, and their like tilts the next.",
+   "data": {
+    "items": [
+     "First like",
+     "Next person leans yes",
+     "More likes",
+     "Higher score"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "In a 2013 news site experiment, comments got one secret upvote or downvote. After an upvote, the next reader was thirty-two percent likelier to upvote. Downvotes got corrected.",
+   "data": {
+    "left": {
+     "label": "Fake upvote",
+     "text": "Next reader 32% likelier to upvote"
+    },
+    "right": {
+     "label": "Fake downvote",
+     "text": "Other readers corrected it"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "Upvoted comments ended with ratings twenty-five percent higher on average.",
+   "data": {
+    "title": "Final rating",
+    "source": "Muchnik, Aral & Taylor 2013, Science",
+    "bars": [
+     {
+      "label": "One early fake upvote",
+      "value": 1.0,
+      "display": "+25%",
+      "hi": true
+     },
+     {
+      "label": "Untouched comment",
+      "value": 0.8,
+      "display": "Baseline"
+     }
+    ],
+    "footer": "The upvote snowballed"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "shelf",
+   "say": "So decide your rating or reply before you read the others. Send this to the friend who picks restaurants by the first review.",
+   "data": {
+    "text": "Your opinion, or the first one?",
+    "accent": [
+     "first"
+    ],
+    "kicker": "Send to the friend who trusts first reviews",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why an early like makes a post seem better",
+  "accent": [
+   "early"
+  ],
+  "sub": "The first signal steers the rest"
+ }
+}
