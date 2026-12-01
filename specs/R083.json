@@ -1,0 +1,118 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R083",
+ "title": "Why 'I'll do it later' needs a when and where",
+ "series": "Psychology you can use",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "calendar",
+   "say": "Later is not a time.",
+   "data": {
+    "lines": [
+     "Later is",
+     "not a time."
+    ],
+    "accent": [
+     "later",
+     "not"
+    ],
+    "size": 110
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "I'll call Mum later. I'll pay the electricity bill later. Neither one says when.",
+   "data": {
+    "left": {
+     "label": "The goal",
+     "text": "Pay the bill later"
+    },
+    "right": {
+     "label": "Missing",
+     "text": "When? Where?"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "An if-then plan names the moment. After Sunday breakfast, I pay the bill. The moment becomes the reminder.",
+   "data": {
+    "items": [
+     "Sunday breakfast ends",
+     "That moment is the cue",
+     "Bill gets paid"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "desk",
+   "say": "In a 2011 study, over three thousand employees got a flu shot letter. Some were also asked to write the date and time they would go.",
+   "data": {
+    "items": [
+     "3,272 employees",
+     "Same clinic letter",
+     "Some wrote a plan"
+    ],
+    "footer": "One extra line on the page",
+    "accent": [
+     "line"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "Thirty-seven percent of the planners got the shot, versus thirty-three percent with no plan.",
+   "data": {
+    "title": "Got the flu shot",
+    "source": "Milkman et al. 2011, PNAS",
+    "bars": [
+     {
+      "label": "No plan prompt",
+      "value": 0.331,
+      "display": "33.1%"
+     },
+     {
+      "label": "Wrote date and time",
+      "value": 0.371,
+      "display": "37.1%",
+      "hi": true
+     }
+    ],
+    "footer": "A small, real bump"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Pick one later and write: when this happens, I will do that. Send this to the friend who always says later.",
+   "data": {
+    "text": "When, exactly, is later?",
+    "accent": [
+     "later?"
+    ],
+    "kicker": "Send to the friend who always says 'later'",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why 'I'll do it later' keeps slipping",
+  "accent": [
+   "later"
+  ],
+  "sub": "Give it a when and a where"
+ }
+}
