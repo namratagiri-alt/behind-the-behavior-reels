@@ -1,0 +1,116 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R008",
+ "title": "Why too many options can mean choosing nothing",
+ "series": "Two forces, one decision",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "shelf",
+   "say": "Twenty-four jams sold fewer than six.",
+   "data": {
+    "lines": [
+     "24 jams sold",
+     "fewer than 6."
+    ],
+    "accent": [
+     "24",
+     "6."
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "phone",
+   "say": "One explanation: every extra option adds comparisons. More comparisons, more effort, more fear of picking wrong. So later starts to feel easier.",
+   "data": {
+    "items": [
+     "More options",
+     "More comparisons",
+     "More effort",
+     "Choose later"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "In a 2000 supermarket study, shoppers who stopped at six jams bought thirty percent of the time. At twenty-four jams, three percent.",
+   "data": {
+    "title": "Bought after tasting",
+    "source": "Iyengar & Lepper 2000, JPSP",
+    "bars": [
+     {
+      "label": "6 jams on display",
+      "value": 1.0,
+      "display": "30%",
+      "hi": true
+     },
+     {
+      "label": "24 jams on display",
+      "value": 0.1,
+      "display": "3%"
+     }
+    ],
+    "footer": "Same jams, bigger table"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "The twist: across fifty experiments, the average effect was close to zero. More choice often did not hurt.",
+   "data": {
+    "left": {
+     "label": "One famous study",
+     "text": "Big drop in buying"
+    },
+    "right": {
+     "label": "50 experiments",
+     "text": "Average effect near zero"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "phone",
+   "say": "A later review found when it bites: complex options, a hard choice, unclear wants, and rushing. Like a food app at 10 p.m.",
+   "data": {
+    "items": [
+     "Complex options",
+     "Hard choice",
+     "Unclear wants",
+     "Rushing"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Name two must-haves, then pick the first option that fits. Send this to the friend who can't order dinner.",
+   "data": {
+    "text": "Too many options, or the wrong moment?",
+    "accent": [
+     "moment?"
+    ],
+    "kicker": "Send to the friend who can't pick dinner",
+    "size": 82
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why too many options can mean choosing nothing",
+  "accent": [
+   "nothing"
+  ],
+  "sub": "When choice overload bites, and when it doesn't"
+ }
+}
