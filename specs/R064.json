@@ -1,0 +1,103 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R064",
+ "title": "Why feedback can make performance worse",
+ "series": "Are you aware?",
+ "cover": {
+  "headline": "Why feedback can make performance worse",
+  "accent": [
+   "worse"
+  ],
+  "sub": "It depends where your attention goes"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "Over a third of feedback backfired.",
+   "data": {
+    "lines": [
+     "Over 1 in 3",
+     "feedback attempts",
+     "backfired."
+    ],
+    "accent": [
+     "backfired."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "meeting",
+   "say": "One explanation: feedback moves your attention. If it points at the task, you adjust the work. If it points at you, you start protecting your image instead.",
+   "data": {
+    "items": [
+     "Feedback lands",
+     "Attention shifts",
+     "Task, or you?",
+     "Fix it, or defend"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "A 1996 review of over six hundred results found feedback helped on average. But in more than a third of cases, performance got worse.",
+   "data": {
+    "title": "Feedback attempts that",
+    "source": "Kluger & DeNisi 1996, Psychological Bulletin",
+    "bars": [
+     {
+      "label": "Lowered performance",
+      "value": 0.36,
+      "display": "over 1/3",
+      "hi": true
+     },
+     {
+      "label": "Did not lower it",
+      "value": 0.64,
+      "display": "under 2/3"
+     }
+    ],
+    "footer": "607 effect sizes, 1996 meta-analysis"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "Think of an appraisal that says, be more proactive. Vague, and about you. Compare that with, send the client update by Friday.",
+   "data": {
+    "left": {
+     "label": "About you",
+     "text": "Be more proactive"
+    },
+    "right": {
+     "label": "About the task",
+     "text": "Client update by Friday"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "meeting",
+   "say": "Next time, ask for one specific thing to change. Send this to the manager who writes, do better.",
+   "data": {
+    "text": "Was it about the task, or about you?",
+    "accent": [
+     "task,",
+     "you?"
+    ],
+    "kicker": "Send to the manager who writes 'do better'",
+    "size": 82
+   }
+  }
+ ]
+}
