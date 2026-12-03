@@ -1,0 +1,119 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R081",
+ "title": "Why the same bedtime steps make sleep easier",
+ "series": "Inside the parent-child dynamic",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "Three steps. Same order. Easier nights.",
+   "data": {
+    "lines": [
+     "3 steps.",
+     "Same order.",
+     "Easier nights."
+    ],
+    "accent": [
+     "same",
+     "easier"
+    ],
+    "size": 104
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "kitchen",
+   "say": "Bath, story, lights out. One explanation: when the order never changes, each step cues the next, so there are fewer surprises to resist.",
+   "data": {
+    "items": [
+     "Bath",
+     "Story",
+     "Lights out"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "night",
+   "say": "In a 2009 trial, four hundred and five families of babies and toddlers kept one fixed routine for two weeks. Mothers reported fewer night wakings, and better moods of their own.",
+   "data": {
+    "items": [
+     "405 families",
+     "Bath, massage, quiet time",
+     "Same order, 2 weeks"
+    ],
+    "footer": "Fewer night wakings reported",
+    "accent": [
+     "fewer"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "A later survey of ten thousand mothers, including in India, linked a nightly routine with about half as many sleep problems.",
+   "data": {
+    "title": "Sleep problems, under 3s",
+    "source": "Mindell et al. 2015, Sleep",
+    "bars": [
+     {
+      "label": "Routine never",
+      "value": 0.472,
+      "display": "47.2%"
+     },
+     {
+      "label": "Routine every night",
+      "value": 0.233,
+      "display": "23.3%",
+      "hi": true
+     }
+    ],
+    "footer": "Linked, not proof of cause"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "In a busy joint family, dinner may run late. The clock can shift. The order can stay.",
+   "data": {
+    "left": {
+     "label": "Can shift",
+     "text": "The clock time"
+    },
+    "right": {
+     "label": "Can stay",
+     "text": "The order of steps"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "Pick three calm steps and keep their order for two weeks. Send this to the parent who dreads bedtime.",
+   "data": {
+    "text": "What are your three steps?",
+    "accent": [
+     "three"
+    ],
+    "kicker": "Send to a parent who dreads bedtime",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the same bedtime steps make sleep easier",
+  "accent": [
+   "same"
+  ],
+  "sub": "Three steps, same order, every night"
+ }
+}
