@@ -1,0 +1,126 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R019",
+ "title": "Do crowds really stop people from helping?",
+ "series": "The invisible rules of human behavior",
+ "cover": {
+  "headline": "Do crowds really stop people from helping?",
+  "accent": [
+   "helping?"
+  ],
+  "sub": "Real footage tells a different story"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "Nine in ten times, someone stepped in.",
+   "data": {
+    "lines": [
+     "9 in 10 times,",
+     "someone",
+     "stepped in."
+    ],
+    "accent": [
+     "stepped",
+     "in."
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "The bystander effect says the more people watching, the more each one waits for someone else.",
+   "data": {
+    "items": [
+     "More people watching",
+     "Each one waits",
+     "Someone else will",
+     "Nobody moves?"
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "bars",
+   "say": "In a 1968 lab study, 85 percent alone reported a seizure. With four others listening, 31 percent did.",
+   "data": {
+    "title": "Reported the seizure",
+    "source": "Darley & Latane 1968, JPSP",
+    "bars": [
+     {
+      "label": "Alone",
+      "value": 0.85,
+      "display": "85%"
+     },
+     {
+      "label": "With 4 others",
+      "value": 0.31,
+      "display": "31%",
+      "hi": true
+     }
+    ],
+    "footer": "Lab study, intercom setup"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "But CCTV of 219 real public conflicts, in three countries, showed someone helped in about nine of ten. More bystanders meant more chances someone would.",
+   "data": {
+    "title": "Real conflicts on CCTV",
+    "source": "Philpot et al. 2020, American Psychologist",
+    "bars": [
+     {
+      "label": "At least one helped",
+      "value": 0.9,
+      "display": "9 in 10",
+      "hi": true
+     },
+     {
+      "label": "Nobody helped",
+      "value": 0.1,
+      "display": "1 in 10"
+     }
+    ],
+    "footer": "219 incidents, UK, Netherlands, South Africa"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "commute",
+   "say": "One explanation: obvious danger is easier to recognize, and research suggests the crowd effect then shrinks.",
+   "data": {
+    "left": {
+     "label": "Unclear",
+     "text": "A sound over an intercom"
+    },
+    "right": {
+     "label": "Obvious",
+     "text": "Someone falls in front of you"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "commute",
+   "say": "If something looks wrong, be the first to ask, are you okay? Then point to one person and ask them to call for help.",
+   "data": {
+    "text": "Will you be the first one?",
+    "accent": [
+     "first"
+    ],
+    "kicker": "Send to whoever says 'someone else will call'",
+    "size": 84
+   }
+  }
+ ]
+}
