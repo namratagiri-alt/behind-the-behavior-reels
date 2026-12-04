@@ -1,0 +1,57 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R047",
+ "title": "How framing changes the same choice",
+ "series": "The decision you didn't notice making",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "money",
+   "say": "Same facts, new words, opposite choice.",
+   "data": {"lines": ["Same facts.", "Opposite choice."], "accent": ["Opposite"], "size": 104}
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "say": "Psychologists call this the framing effect. Research suggests that when options are worded as gains, we lean toward the safe bet. Word the same options as losses, and we start gambling.",
+   "data": {"items": ["Same options", "Worded as gains", "Pick the safe bet", "Worded as losses: gamble"]}
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In a classic study, a plan that would save two hundred of six hundred people was chosen by seventy-two percent. Described as four hundred people dying, only twenty-two percent chose it.",
+   "data": {
+    "title": "Chose the sure plan",
+    "source": "Tversky & Kahneman 1981, Science",
+    "bars": [
+     {"label": "\"200 people saved\"", "value": 0.72, "display": "72%", "hi": true},
+     {"label": "\"400 people die\"", "value": 0.22, "display": "22%"}
+    ],
+    "footer": "Same outcome, different words"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "phone",
+   "say": "Now your phone shows a festival sale. Pay today and save two thousand rupees, or wait and lose two thousand. Same deal, but the loss version may feel more urgent.",
+   "data": {
+    "left": {"label": "Gain frame", "text": "Save Rs 2,000 today"},
+    "right": {"label": "Loss frame", "text": "Lose Rs 2,000 if you wait"}
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "Before you decide, flip the wording and see if you still want it. Send this to the friend who never misses a last-chance sale.",
+   "data": {"text": "Does it still look good flipped?", "accent": ["flipped?"], "kicker": "Send to your last-chance-sale friend", "size": 82}
+  }
+ ],
+ "cover": {"headline": "How framing changes the same choice", "accent": ["framing"], "sub": "Same facts, opposite decision"}
+}
