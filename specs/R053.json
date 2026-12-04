@@ -1,0 +1,104 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R053",
+ "title": "Why a few seconds of silence feel so awkward",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "Four silent seconds can sting.",
+   "data": {
+    "lines": [
+     "4 silent seconds",
+     "can sting."
+    ],
+    "accent": [
+     "4",
+     "sting."
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "say": "Most talk has a rhythm. You speak, someone replies, quickly. One explanation is that this smooth flow quietly signals that we belong. When it breaks, we start to wonder if we are out.",
+   "data": {
+    "items": [
+     "You speak",
+     "A quick reply",
+     "\"We're in sync\"",
+     "Pause: \"Am I out?\""
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "countdown",
+   "illustration": "meeting",
+   "say": "In a Dutch study, people watched a group conversation with a single four-second pause after one remark.",
+   "data": {
+    "text": "ONE PAUSE",
+    "start_secs": 4,
+    "sub": "Four seconds, after one remark"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "desk",
+   "say": "Most did not consciously notice it. Yet they reported feeling more rejected and less sure of themselves.",
+   "data": {
+    "items": [
+     "Pause barely noticed",
+     "More rejected",
+     "Less self-assured"
+    ],
+    "footer": "Koudenburg et al. 2011, JESP",
+    "accent": []
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "So your joke in the Monday stand-up meets a pause, and you rush to explain it. But a pause can just mean people are thinking.",
+   "data": {
+    "left": {
+     "label": "What happened",
+     "text": "A short pause"
+    },
+    "right": {
+     "label": "What it felt like",
+     "text": "Nobody liked it"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "meeting",
+   "say": "Next time, let one pause sit for a breath before you fill it. Send this to the friend who fills every silence.",
+   "data": {
+    "text": "Can you let one pause sit?",
+    "accent": [
+     "pause"
+    ],
+    "kicker": "Send to the friend who fills every silence",
+    "size": 86
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why a few seconds of silence feel so awkward",
+  "accent": [
+   "silence"
+  ],
+  "sub": "Four seconds can feel like rejection"
+ }
+}
