@@ -1,0 +1,33 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R072",
+ "title": "Why your memory edits details without telling you",
+ "series": "Are you aware?",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "commute",
+   "say": "Same trip. Two very different memories.",
+   "data": {"lines": ["Same trip.", "Two memories."], "accent": ["Two"], "size": 112}},
+  {"role": "setup", "type": "chain", "illustration": "night",
+   "say": "Memory doesn't replay a recording. Research suggests it rebuilds the scene each time you recall it, and new details can slip in.",
+   "data": {"items": ["You recall it", "Memory rebuilds it", "A new detail slips in", "It feels original"]}},
+  {"role": "proof", "type": "bars",
+   "say": "In a classic study, people watched a short car crash film. A week later, those asked how fast the cars smashed were more than twice as likely to recall broken glass.",
+   "data": {"title": "Remembered broken glass", "source": "Loftus & Palmer 1974, JVLVB",
+            "bars": [{"label": "Asked 'smashed'", "value": 0.32, "display": "32%", "hi": true},
+                     {"label": "Asked 'hit'", "value": 0.14, "display": "14%"}],
+            "footer": "50 people per group, one week later"}},
+  {"role": "proof", "type": "headline", "illustration": "commute",
+   "say": "There was no glass. One word added it.",
+   "data": {"lines": ["No glass.", "One word", "added it."], "accent": ["One", "word"], "size": 104}},
+  {"role": "proof", "type": "split", "illustration": "park",
+   "say": "So you and your sister can both be honest about that trip, and still remember it differently.",
+   "data": {"left": {"label": "Your version", "text": "We left at ten"}, "right": {"label": "Her version", "text": "We left at midnight"}}},
+  {"role": "takeaway", "type": "question", "illustration": "phone",
+   "say": "Before you argue, check a photo or an old message. Send this to the friend who swears it happened their way.",
+   "data": {"text": "Whose memory edited the trip?", "accent": ["edited"], "kicker": "Send to the friend who swears it was their way", "size": 84}}
+ ],
+ "cover": {"headline": "Why you remember the same trip differently", "accent": ["differently"], "sub": "One word changed what people remembered"}
+}
