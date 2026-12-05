@@ -1,0 +1,36 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R085",
+ "title": "Why 'only 2 left' makes you want it more",
+ "series": "The psychology of buying",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "shelf",
+   "say": "Only two left? Now you want it.",
+   "data": {"lines": ["Only 2 left?", "Now you want it."], "accent": ["want"], "size": 108}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Festive sale. The app says only two left in your size. A minute ago, you weren't even sure.",
+   "data": {"messages": [
+     {"from": "them", "text": "Only 2 left in your size!", "meta": "Shopping app, festive sale"},
+     {"from": "me", "text": "Wasn't even sure I liked it"},
+     {"from": "me", "text": "Added to cart"}]}},
+  {"role": "setup", "type": "chain", "illustration": "shelf",
+   "say": "Sale psychology calls this scarcity. Few left hints that others want it, and missing out starts to feel like losing.",
+   "data": {"items": ["Only a few left", "Others must want it", "Missing out feels like a loss", "Add to cart"]}},
+  {"role": "proof", "type": "split", "illustration": "kitchen",
+   "say": "In a classic study, cookies from a jar of two were liked more than the same cookies from a jar of ten.",
+   "data": {"left": {"label": "Jar of 10", "text": "Liked less"}, "right": {"label": "Jar of 2", "text": "Liked more"}}},
+  {"role": "proof", "type": "bars",
+   "say": "And in grocery store data, deals with a limit per customer lifted sales more than twice as much.",
+   "data": {"title": "Sales lift from a deal", "source": "Inman, Peter & Raghubir 1997, JCR",
+            "bars": [{"label": "Deal + 'limit per customer'", "value": 1.0, "display": "+544%", "hi": true},
+                     {"label": "Deal, no limit", "value": 0.37, "display": "+202%"}],
+            "footer": "Above normal sales, one grocery chain"}},
+  {"role": "takeaway", "type": "question", "illustration": "shelf",
+   "say": "Ask yourself: would I still buy it if fifty were left? Send this to the friend who panics at only two left.",
+   "data": {"text": "Still want it with 50 left?", "accent": ["50"], "kicker": "Send to the friend who panics at 'only 2 left'", "size": 74}}
+ ],
+ "cover": {"headline": "Why 'only 2 left' makes you want it more", "accent": ["want"], "sub": "Same cookie. Smaller jar. Liked more."}
+}
