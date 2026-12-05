@@ -1,0 +1,16 @@
+{
+ "id": "C002",
+ "title": "7 psychology facts research doesn't support",
+ "series": "Myth vs psychology",
+ "cover": {"headline": "7 psychology 'facts' research doesn't support", "accent": ["research"], "sub": "Popular myths, what studies actually found, and a better habit for each", "illustration": "shelf"},
+ "items": [
+  {"title": "Myth: we only use 10% of our brain", "body": "Brain imaging shows activity across the whole brain over a day, and damage to almost any area causes some loss.", "try": "When a claim sounds too neat, ask who measured it and how.", "source": "Lilienfeld et al., 2010, 50 Great Myths of Popular Psychology", "illustration": "desk"},
+  {"title": "Myth: you're left-brained or right-brained", "body": "A scan study of over 1,000 people found no sign that individuals rely more on one whole side of the brain.", "try": "Describe skills you practice, not a brain side you were born with.", "source": "Nielsen et al., 2013, PLoS ONE", "illustration": "meeting"},
+  {"title": "Myth: learn in your 'learning style'", "body": "A major review found little good evidence that teaching to a preferred style improves learning.", "try": "Match the method to the material: diagrams for maps, practice for skills.", "source": "Pashler et al., 2008, Psychological Science in the Public Interest", "illustration": "desk"},
+  {"title": "Myth: a habit takes 21 days", "body": "In one study, habits took a median of 66 days to feel automatic, ranging from 18 to 254 days.", "try": "Judge a habit by how automatic it feels, not by the calendar.", "source": "Lally et al., 2010, European Journal of Social Psychology", "illustration": "calendar"},
+  {"title": "Myth: multitasking saves time", "body": "Switching between tasks has a time cost each time, and the cost grows when the tasks are complex.", "try": "Batch messages into set times instead of switching all day.", "source": "Rubinstein, Meyer & Evans, 2001, J Exp Psychology: HPP", "illustration": "phone"},
+  {"title": "Myth: venting anger lets it out", "body": "In an experiment, people who hit a punching bag while thinking about the person who angered them ended up angrier than people who did nothing.", "try": "Pause or do something calming before you respond.", "source": "Bushman, 2002, Personality and Social Psychology Bulletin", "illustration": "night"},
+  {"title": "Myth: opposites attract", "body": "A meta-analysis found similarity, especially feeling similar, tends to go with attraction more than difference.", "try": "Notice shared values, not just shared tastes.", "source": "Montoya, Horton & Kirchner, 2008, J Social and Personal Relationships", "illustration": "park"}
+ ],
+ "closing": {"action": "Which one did you believe? Send this to the friend who still quotes it.", "accent": ["believe"], "kicker": "Save this for your next 'fun fact' debate", "illustration": "phone"}
+}
