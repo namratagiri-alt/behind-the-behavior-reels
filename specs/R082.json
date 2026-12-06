@@ -1,0 +1,36 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R082",
+ "title": "Why you keep checking your phone without a notification",
+ "series": "Have you wondered?",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "phone",
+   "say": "No notification. You checked anyway.",
+   "data": {"lines": ["No notification.", "You checked anyway."], "accent": ["anyway."], "size": 100}},
+  {"role": "setup", "type": "chat", "illustration": "commute",
+   "say": "Why do I keep checking my phone? In the lift. At a red light. Unlock, one app, lock. And you forget why.",
+   "data": {"messages": [
+     {"from": "them", "text": "Red light. 40 seconds.", "meta": "No new alerts"},
+     {"from": "me", "text": "Unlock. Open one app."},
+     {"from": "me", "text": "Wait, why did I open this?"}]}},
+  {"role": "setup", "type": "chain", "illustration": "phone",
+   "say": "Researchers call it a checking habit. A pause becomes the cue. Unlocking is the routine. Something new is the reward.",
+   "data": {"items": ["A pause or boredom", "Unlock", "One quick app", "Something new"]}},
+  {"role": "proof", "type": "bars", "illustration": "desk",
+   "say": "When young adults wore small cameras in daily life, most phone checks started with no alert at all.",
+   "data": {"title": "Who started the check?", "source": "Heitmayer & Lahlou 2021, Computers in Human Behavior",
+            "bars": [{"label": "The user, no alert", "value": 0.89, "display": "89%", "hi": true},
+                     {"label": "A notification", "value": 0.11, "display": "11%"}],
+            "footer": "37 young adults, UK, France, Germany"}},
+  {"role": "proof", "type": "split", "illustration": "kitchen",
+   "say": "Half the checks lasted under thirty seconds. Waiting for the kettle, a dull task, a quiet moment. That's the cue.",
+   "data": {"left": {"label": "The cue", "text": "Kettle, queue, dull task"}, "right": {"label": "The check", "text": "Under 30 seconds"}}},
+  {"role": "takeaway", "type": "question", "illustration": "phone",
+   "say": "Try moving one app off your home screen for a week. Did it buzz, or did you?",
+   "data": {"text": "Did it buzz, or did you?", "accent": ["you?"], "kicker": "Send to the friend who checks mid-conversation", "size": 76}}
+ ],
+ "cover": {"headline": "Why you keep checking your phone", "accent": ["checking"], "sub": "In one study, 89% of checks had no alert."}
+}
