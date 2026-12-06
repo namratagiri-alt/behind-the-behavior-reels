@@ -1,0 +1,129 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R069",
+ "title": "Why couples fight more after a bad night's sleep",
+ "series": "Have you wondered?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "Why couples fight after a bad night.",
+   "data": {
+    "lines": [
+     "Why couples fight",
+     "after a bad night"
+    ],
+    "accent": [
+     "bad",
+     "night"
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "kitchen",
+   "say": "You slept five hours. Your partner asks who forgot the milk. Somehow, it lands like an attack.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Who forgot the milk again?",
+      "meta": "8:05 AM, after a 1 AM night"
+     },
+     {
+      "from": "me",
+      "text": "Why is it always my fault?!"
+     },
+     {
+      "from": "them",
+      "text": "I only asked..."
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "night",
+   "say": "One explanation: sleep loss turns up your emotional reaction and weakens the brakes that usually calm it.",
+   "data": {
+    "left": {
+     "label": "Reaction",
+     "text": "Turned up"
+    },
+    "right": {
+     "label": "Brakes",
+     "text": "Weaker"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "night",
+   "say": "In one brain scan study, after about thirty five hours awake, the amygdala reacted over sixty percent more to upsetting images.",
+   "data": {
+    "title": "Emotional brain reaction",
+    "source": "Yoo et al. 2007, Current Biology",
+    "bars": [
+     {
+      "label": "Slept normally",
+      "value": 0.6,
+      "display": "Baseline"
+     },
+     {
+      "label": "Awake about 35 hours",
+      "value": 0.97,
+      "display": "60%+ more",
+      "hi": true
+     }
+    ],
+    "footer": "26 young adults, one lab study"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "And couples? In a diary study, people reported more conflict after poor sleep. In the lab, poor sleepers read their partner's feelings less accurately.",
+   "data": {
+    "left": {
+     "label": "Diary study",
+     "text": "More conflict next day"
+    },
+    "right": {
+     "label": "Lab talk",
+     "text": "Feelings misread"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "After a short night, try: I slept badly, can we talk tonight? So, was it the fight, or the night?",
+   "data": {
+    "text": "The fight, or the night?",
+    "accent": [
+     "night?"
+    ],
+    "kicker": "Send this to your sleepy partner",
+    "size": 80
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why couples fight after a bad night",
+  "accent": [
+   "bad",
+   "night"
+  ],
+  "sub": "Sleep loss turns up the reaction."
+ }
+}
