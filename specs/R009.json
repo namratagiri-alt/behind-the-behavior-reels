@@ -1,0 +1,125 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R009",
+ "title": "Why we defend a purchase more after paying",
+ "series": "The psychology of buying",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "money",
+   "say": "You paid. Now you're its lawyer.",
+   "data": {
+    "lines": [
+     "You paid.",
+     "Now you're",
+     "its lawyer."
+    ],
+    "accent": [
+     "lawyer."
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Consumer psychology calls it post purchase rationalization. Before buying, doubts. After paying, arguments.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Wasn't that phone overpriced?",
+      "meta": "Two days after the big purchase"
+     },
+     {
+      "from": "me",
+      "text": "The camera alone is worth it"
+     },
+     {
+      "from": "me",
+      "text": "Honestly, best decision ever"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "money",
+   "say": "One explanation is cognitive dissonance. Doubting what you paid for feels bad, so the mind upgrades the choice.",
+   "data": {
+    "items": [
+     "I paid a lot",
+     "Maybe it wasn't worth it?",
+     "That feels bad",
+     "So it must be great"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "money",
+   "say": "In a classic 1968 study, racetrack bettors rated their horse's chances, seconds before or seconds after a two dollar bet.",
+   "data": {
+    "left": {
+     "label": "Seconds before",
+     "text": "Asked about their horse"
+    },
+    "right": {
+     "label": "Seconds after",
+     "text": "Different bettors, same question"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "Before betting, a fair chance. After betting, a good chance. Nothing about the horse had changed.",
+   "data": {
+    "title": "Chance my horse wins",
+    "source": "Knox & Inkster 1968, JPSP",
+    "bars": [
+     {
+      "label": "Seconds before the bet",
+      "value": 0.5,
+      "display": "3.48 fair"
+     },
+     {
+      "label": "Seconds after the bet",
+      "value": 0.69,
+      "display": "4.81 good",
+      "hi": true
+     }
+    ],
+    "footer": "Medians on a 1 to 7 scale, 141 bettors"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "Before you defend a purchase, ask: would I buy it again today? Or am I just its lawyer?",
+   "data": {
+    "text": "Buyer, or lawyer?",
+    "accent": [
+     "lawyer?"
+    ],
+    "kicker": "Send to the friend still defending their new phone",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why we defend what we just bought",
+  "accent": [
+   "defend"
+  ],
+  "sub": "Same horse. Seconds later. More confident."
+ }
+}
