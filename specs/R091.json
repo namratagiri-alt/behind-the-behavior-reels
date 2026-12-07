@@ -1,0 +1,125 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R091",
+ "title": "Why your friends seem to have more friends than you",
+ "series": "Have you wondered?",
+ "cover": {
+  "headline": "Your friends really do have more friends",
+  "accent": [
+   "really"
+  ],
+  "sub": "It's math, not your worth."
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "Your friends really do have more friends.",
+   "data": {
+    "lines": [
+     "Your friends",
+     "really do have",
+     "more friends."
+    ],
+    "accent": [
+     "really"
+    ],
+    "size": 104
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Scrolling stories, everyone seems more surrounded. Social media comparison is one reason. Plain math is another.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Brunch with the whole gang!",
+      "meta": "Story, 2h ago"
+     },
+     {
+      "from": "them",
+      "text": "Road trip, 12 of us"
+     },
+     {
+      "from": "me",
+      "text": "Home again. Am I behind?"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "park",
+   "say": "Popular people sit in many circles, including yours. So you see them more often.",
+   "data": {
+    "items": [
+     "Popular people",
+     "Sit in many circles",
+     "Including yours",
+     "So they feel typical"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "It's called the friendship paradox. In Facebook data on 721 million users, most had fewer friends than their typical friend.",
+   "data": {
+    "title": "Vs. their typical friend",
+    "source": "Ugander et al. 2011, Facebook data",
+    "bars": [
+     {
+      "label": "Fewer friends",
+      "value": 0.836,
+      "display": "83.6%",
+      "hi": true
+     },
+     {
+      "label": "Same or more",
+      "value": 0.164,
+      "display": "16.4%"
+     }
+    ],
+    "footer": "721M users, 2011; typical = median"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "night",
+   "say": "And feeds show highlights. Research suggests we underestimate others' quiet, low days.",
+   "data": {
+    "left": {
+     "label": "You see",
+     "text": "Their best moments"
+    },
+    "right": {
+     "label": "You live",
+     "text": "Your whole week"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "phone",
+   "say": "Next time a feed makes you feel behind, remember who you are sampling. Less liked, or just math?",
+   "data": {
+    "text": "Less liked, or just math?",
+    "accent": [
+     "math?"
+    ],
+    "kicker": "Send to the friend who feels left out lately",
+    "size": 86
+   }
+  }
+ ]
+}
