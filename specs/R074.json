@@ -1,0 +1,62 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R074",
+ "title": "Why one partner chases and the other pulls away",
+ "series": "The psychology behind...",
+ "cover": {
+  "headline": "You push. They go quiet.",
+  "accent": ["quiet"],
+  "sub": "The loop many couples fall into."
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "You push to talk. They go quiet.",
+   "data": {"lines": ["You push to talk.", "They go quiet."], "accent": ["quiet"], "size": 110, "kicker": "Relationship psychology"}
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Relationship psychology has a name for this loop: demand and withdraw. One partner presses. The other pulls back.",
+   "data": {"messages": [
+     {"from": "me", "text": "Can we talk about this?"},
+     {"from": "them", "text": "Not now."},
+     {"from": "me", "text": "We never talk!"},
+     {"from": "them", "text": "...", "meta": "Seen"}
+   ]}
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "Each side sees the other as the cause. So the more one pushes, the more the other pulls away.",
+   "data": {"left": {"label": "Pusher sees", "text": "They never listen"}, "right": {"label": "Withdrawer sees", "text": "They always pressure me"}}
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "say": "A review of seventy four studies, with over fourteen thousand people, linked this loop to lower relationship satisfaction.",
+   "data": {"items": ["74 studies", "14,000+ people", "Lower satisfaction"], "footer": "Schrodt et al. 2014", "accent": ["2014"]}
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "night",
+   "say": "But who pushes isn't fixed. Research suggests it's often whoever wants more change. Change the topic, and the roles can shift.",
+   "data": {"left": {"label": "Your topic", "text": "You push"}, "right": {"label": "Their topic", "text": "They push"}}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "Next time, name the loop, not the person, and agree on a time to come back. So, are you pushing, or wanting change?",
+   "data": {"text": "Pushing, or wanting change?", "accent": ["change?"], "kicker": "Send this to your partner before the next big talk", "size": 84}
+  }
+ ]
+}
