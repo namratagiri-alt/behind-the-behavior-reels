@@ -1,0 +1,57 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R088",
+ "title": "Why kids copy steps that do nothing",
+ "series": "Inside the parent-child dynamic",
+ "cover": {
+  "headline": "Chimps skipped it. Kids copied it.",
+  "accent": ["copied"],
+  "sub": "The useless step kids keep."
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "Chimps skipped it. Kids copied it.",
+   "data": {"lines": ["Chimps skipped it.", "Kids copied it."], "accent": ["copied"], "size": 110, "kicker": "The useless step", "_fast": true}
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "kitchen",
+   "say": "Here's child behavior, explained. You tap the steel cup twice before washing it. Your child taps it twice too, every time.",
+   "data": {"items": ["Tap the cup twice", "Then wash it", "Your child watches", "Taps twice too"]}
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "shelf",
+   "say": "In a puzzle box study, chimps dropped a pointless step once they could see it did nothing. Young children kept it.",
+   "data": {"left": {"label": "Chimps", "text": "Skipped the useless step"}, "right": {"label": "Kids", "text": "Copied every step"}}
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "say": "In later studies, kids aged three to five were warned to ignore the silly steps. They still copied them.",
+   "data": {"items": ["Saw silly steps", "Told to ignore them", "Copied them anyway"], "footer": "Lyons et al. 2007, PNAS", "accent": ["PNAS"]}
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "park",
+   "say": "One explanation: kids assume adults do things for a reason. Another: copying helps them belong.",
+   "data": {"left": {"label": "Force 1", "text": "Adults must have a reason"}, "right": {"label": "Force 2", "text": "Copying helps belong"}}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Researchers think it may help traditions pass down. So when you teach, say which steps matter. Useless step, or tradition?",
+   "data": {"text": "Useless step, or tradition?", "accent": ["tradition?"], "kicker": "Send to a parent whose kid copies everything", "size": 86}
+  }
+ ]
+}
