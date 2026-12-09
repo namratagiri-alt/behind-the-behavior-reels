@@ -1,0 +1,114 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R094",
+ "title": "Why the person who talks most often becomes the leader",
+ "series": "Your brain at work",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "The quiet one had the answer.",
+   "data": {
+    "lines": [
+     "The quiet one",
+     "had the answer."
+    ],
+    "accent": [
+     "answer."
+    ],
+    "size": 104
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "meeting",
+   "say": "A made-up kickoff. Rohan talks for twenty minutes. Meera's one sentence fixes the deadline. Who becomes lead?",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Rohan: 20 minutes of ideas",
+      "meta": "Fictional project kickoff"
+     },
+     {
+      "from": "me",
+      "text": "Meera: one line that fixed the deadline"
+     },
+     {
+      "from": "them",
+      "text": "Team lead: Rohan"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Researchers call it the babble hypothesis. Talk reads as confidence, and confidence as competence.",
+   "data": {
+    "items": [
+     "More talk time",
+     "Seen as confident",
+     "Seen as capable",
+     "Named the leader"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "In a 2020 study, 256 students in 33 groups played a strategy game with no set leader. Then teammates named who led.",
+   "data": {
+    "left": {
+     "label": "The task",
+     "text": "33 groups, no set leader"
+    },
+    "right": {
+     "label": "The vote",
+     "text": "Teammates name who led"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "say": "Speaking time predicted the votes, even after accounting for intelligence and personality.",
+   "data": {
+    "items": [
+     "Talk time predicted votes",
+     "Beyond intelligence",
+     "Beyond personality"
+    ],
+    "footer": "MacLaren et al. 2020, Leadership Quarterly"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "meeting",
+   "say": "Before your next decision, ask the quietest person first. Was it the best idea, or just the loudest?",
+   "data": {
+    "text": "Best idea, or just the loudest?",
+    "accent": [
+     "loudest?"
+    ],
+    "kicker": "Send to the colleague who never gets a word in",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the loudest person becomes the leader",
+  "accent": [
+   "loudest"
+  ],
+  "sub": "Talk time can beat good ideas."
+ }
+}
