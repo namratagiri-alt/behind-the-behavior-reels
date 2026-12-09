@@ -1,0 +1,126 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R057",
+ "title": "Why 'I'll start Monday' feels so convincing",
+ "series": "Why we do that",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "calendar",
+   "say": "Starting Monday. You've said it before.",
+   "data": {
+    "lines": [
+     "\"Starting",
+     "Monday.\"",
+     "Again?"
+    ],
+    "accent": [
+     "Monday.\""
+    ],
+    "size": 112
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Researchers call it the fresh start effect. A Monday, a birthday, or the first of the month feels like a clean page.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Did you start the budget?",
+      "meta": "Thursday, three days after salary day"
+     },
+     {
+      "from": "me",
+      "text": "From the 1st. New month, new me"
+     },
+     {
+      "from": "them",
+      "text": "You said that last month"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "One explanation: a new date puts distance between you and your old slips. They start to feel like a past version of you.",
+   "data": {
+    "items": [
+     "New date",
+     "Old slips feel \"past\"",
+     "A better me feels possible",
+     "Motivation jumps"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "calendar",
+   "say": "In one university gym, visits rose about a third at the start of each week, and almost half at a new semester.",
+   "data": {
+    "title": "Gym visits vs a usual day",
+    "source": "Dai, Milkman & Riis 2014, Management Science",
+    "bars": [
+     {
+      "label": "Start of a new week",
+      "value": 0.334,
+      "display": "+33%"
+     },
+     {
+      "label": "Start of a new semester",
+      "value": 0.471,
+      "display": "+47%",
+      "hi": true
+     }
+    ],
+    "footer": "11,912 students, one US university"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "Even a label works. Calling March twentieth the first day of spring more than tripled sign ups for goal reminders.",
+   "data": {
+    "left": {
+     "label": "Plain label",
+     "text": "\"Third Thursday in March\": 7% signed up"
+    },
+    "right": {
+     "label": "Fresh start",
+     "text": "\"First day of spring\": 26% signed up"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "But fresh starts help you begin, not keep going. Keep Monday, and take one tiny step today. Monday, or today?",
+   "data": {
+    "text": "Monday, or today?",
+    "accent": [
+     "today?"
+    ],
+    "kicker": "Send to your 'from Monday' friend",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why 'I'll start Monday' feels so convincing",
+  "accent": [
+   "Monday"
+  ],
+  "sub": "The fresh start effect, explained"
+ }
+}
