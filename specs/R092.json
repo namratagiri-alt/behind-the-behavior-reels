@@ -1,0 +1,35 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R092",
+ "title": "Why the person who notices ends up doing the chore",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "kitchen",
+   "say": "Who noticed the milk ran out?",
+   "data": {"lines": ["Who noticed", "the milk ran out?"], "accent": ["noticed"], "size": 104}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Not who bought it. Who noticed. That is the mental load, and it starts before any chore gets done.",
+   "data": {"messages": [
+     {"from": "them", "text": "Gas cylinder booked?", "meta": "Family group"},
+     {"from": "them", "text": "School form is due Friday"},
+     {"from": "me", "text": "Already on it. Again."}]}},
+  {"role": "setup", "type": "chain", "illustration": "calendar",
+   "say": "Sociologist Allison Daminger describes four steps: spot the need, find options, decide, then keep track.",
+   "data": {"items": ["Spot the need", "Find options", "Decide", "Keep track"]}},
+  {"role": "proof", "type": "split", "illustration": "kitchen",
+   "say": "In her interviews with 35 couples, deciding was often shared. Spotting needs and keeping track mostly were not.",
+   "data": {"left": {"label": "Often shared", "text": "Deciding"}, "right": {"label": "Less shared", "text": "Spotting and tracking"}}},
+  {"role": "proof", "type": "stack",
+   "say": "One explanation: couples quietly split up who remembers what. So whoever notices first can become the default owner.",
+   "data": {"items": ["One person notices", "Other stops looking", "Noticer owns it"],
+            "footer": "Daminger 2019, ASR; Wegner et al. 1991, JPSP"}},
+  {"role": "takeaway", "type": "question", "illustration": "calendar",
+   "say": "Try handing over one whole task, noticing included. So who does the noticing in your home?",
+   "data": {"text": "Who does the noticing in your home?", "accent": ["noticing"],
+            "kicker": "Send to the one who always remembers", "size": 84}}
+ ],
+ "cover": {"headline": "Why the person who notices does the chore", "accent": ["notices"], "sub": "The mental load starts before the doing."}
+}
