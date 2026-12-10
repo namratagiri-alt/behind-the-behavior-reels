@@ -1,0 +1,113 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R093",
+ "title": "Why one option exists only to sell another",
+ "series": "The psychology of buying",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "shelf",
+   "say": "One option here exists to sell another.",
+   "data": {
+    "lines": [
+     "One option exists",
+     "to sell another."
+    ],
+    "accent": [
+     "sell"
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Cinema popcorn. Small is two hundred rupees, large is four hundred. You lean small. Then you spot a medium at three eighty.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Small Rs 200 / Large Rs 400",
+      "meta": "Cinema counter, example prices"
+     },
+     {
+      "from": "them",
+      "text": "Medium Rs 380"
+     },
+     {
+      "from": "me",
+      "text": "Large, obviously"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "money",
+   "say": "Now large feels like a steal. This is the decoy effect: a worse option makes its neighbor look smart.",
+   "data": {
+    "items": [
+     "Medium at Rs 380",
+     "Large looks cheap",
+     "You upsize"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "shelf",
+   "say": "The twist: across thirty eight studies, it showed up when options were compared as numbers, but often vanished when people could see or taste them.",
+   "data": {
+    "left": {
+     "label": "As numbers",
+     "text": "Decoy often works"
+    },
+    "right": {
+     "label": "Seen, tasted",
+     "text": "Often fails"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "say": "A related pull: middle options often gain share, and both effects grew when people expected to explain their choice.",
+   "data": {
+    "items": [
+     "Extremes feel risky",
+     "Middle feels safe",
+     "Easy to explain"
+    ],
+    "footer": "Simonson 1989, JCR; Frederick et al. 2014, JMR"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "shelf",
+   "say": "Next time, hide the option you would never buy. Still want its neighbor? So which option was selling you?",
+   "data": {
+    "text": "Which option was selling you?",
+    "accent": [
+     "selling"
+    ],
+    "kicker": "Send to the friend who always upsizes",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why one option exists only to sell another",
+  "accent": [
+   "sell"
+  ],
+  "sub": "The decoy effect, and where it fails."
+ }
+}
