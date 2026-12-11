@@ -1,0 +1,110 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R079",
+ "title": "Why your habits vanish on holiday",
+ "series": "Your brain is not broken",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "One trip home. Every habit gone.",
+   "data": {
+    "lines": [
+     "One trip home.",
+     "Habits gone?"
+    ],
+    "accent": [
+     "gone?"
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Diwali week at your parents' place. No morning walk. Back home, restarting feels hard.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Diwali week at home!",
+      "meta": "Example"
+     },
+     {
+      "from": "me",
+      "text": "Haven't walked all week..."
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "Habit psychology suggests habits run on cues: same time, same place. Change the place, the cue is gone.",
+   "data": {
+    "items": [
+     "Same time, same place",
+     "Cue starts the habit",
+     "New place: no cue"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "When a hundred and fifteen students changed universities, their habits mostly survived only if the setting stayed similar.",
+   "data": {
+    "left": {
+     "label": "Setting similar",
+     "text": "Habit carried on"
+    },
+    "right": {
+     "label": "Setting changed",
+     "text": "Habit disrupted"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "park",
+   "say": "The upside: in a UK study of eight hundred adults, a green habits nudge worked better on recent movers.",
+   "data": {
+    "items": [
+     "Recently moved",
+     "Old cues gone",
+     "New habit easier"
+    ],
+    "footer": "Wood et al. 2005; Verplanken & Roy 2016"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "Somewhere new? Rebuild one cue on day one. So did your habit fail, or lose its cue?",
+   "data": {
+    "text": "Habit failed, or cue lost?",
+    "accent": [
+     "cue lost?"
+    ],
+    "kicker": "Send to the friend packing for a trip",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why your habits vanish on holiday",
+  "accent": [
+   "vanish"
+  ],
+  "sub": "It may be the missing cue, not you."
+ }
+}
