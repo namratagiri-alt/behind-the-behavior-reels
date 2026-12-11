@@ -1,0 +1,56 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R004",
+ "title": "Why resting can make you feel guilty",
+ "series": "Why we do that",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "calendar",
+   "say": "Why does resting make you feel guilty?",
+   "data": {"lines": ["Guilty for", "resting?"], "accent": ["resting?"], "size": 110}
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Sunday, no plans. You finally sit down, and a voice says you should be doing something useful.",
+   "data": {"messages": [
+     {"from": "them", "text": "Free Sunday. No plans!", "meta": "Example"},
+     {"from": "me", "text": "Should be doing something useful..."}
+   ]}
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "night",
+   "say": "One explanation: a learned rule that time must be productive. Then pure fun starts to look like waste.",
+   "data": {"items": ["Time must be useful", "Fun looks like waste", "Guilt replaces joy"]}
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "park",
+   "say": "In four studies with thirteen hundred people, those who saw leisure as wasteful enjoyed fun-only plans, like a party, less. Leisure with a goal, like exercise, was not linked.",
+   "data": {"left": {"label": "Just for fun", "text": "Enjoyed less"}, "right": {"label": "For a goal", "text": "No clear link"}}
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "say": "And after reading that leisure is unproductive, people enjoyed funny cat videos less.",
+   "data": {"items": ["Read: leisure is waste", "Watch cat videos", "Enjoy them less"], "footer": "Tonietto et al. 2021, JESP"}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "Next free hour, catch the word waste in your head. So what makes you guilty: the rest, or the label?",
+   "data": {"text": "The rest, or the label?", "accent": ["label?"], "kicker": "Send to the friend who can't sit still on Sundays", "size": 90}
+  }
+ ],
+ "cover": {"headline": "Why resting can make you feel guilty", "accent": ["guilty"], "sub": "It may be the label, not the hour."}
+}
