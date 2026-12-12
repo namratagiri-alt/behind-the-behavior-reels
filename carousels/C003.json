@@ -1,0 +1,73 @@
+{
+ "id": "C003",
+ "title": "7 ways you misjudge what others think of you",
+ "series": "Your brain is not broken",
+ "cover": {
+  "headline": "What others think of you: 7 ways you guess wrong",
+  "accent": [
+   "others",
+   "wrong"
+  ],
+  "sub": "Research suggests our guesses about other people's reactions often run too gloomy",
+  "illustration": "night"
+ },
+ "items": [
+  {
+   "title": "They liked you more than you think",
+   "body": "After first conversations, people underestimated how much their new partner liked them. Researchers call it the liking gap.",
+   "try": "After a chat, assume it went a bit better than it felt.",
+   "source": "Boothby, Cooney, Sandstrom & Clark, 2018, Psychological Science",
+   "illustration": "park"
+  },
+  {
+   "title": "Your feelings are less visible than they seem",
+   "body": "In experiments, people overestimated how easily others could read their inner states, such as when they were lying or disgusted.",
+   "try": "When you feel exposed, remember others see less than you feel.",
+   "source": "Gilovich, Savitsky & Medvec, 1998, J Personality and Social Psychology",
+   "illustration": "meeting"
+  },
+  {
+   "title": "A thank-you lands better than you expect",
+   "body": "People writing gratitude letters underestimated how happy the recipient would feel and overestimated how awkward it would be.",
+   "try": "Send one specific thank-you message today.",
+   "source": "Kumar & Epley, 2018, Psychological Science",
+   "illustration": "desk"
+  },
+  {
+   "title": "Compliments feel awkward to give, not to get",
+   "body": "Across five studies, people underestimated how good their compliments made others feel and overestimated the discomfort.",
+   "try": "Say the kind thought out loud instead of keeping it.",
+   "source": "Boothby & Bohns, 2021, Personality and Social Psychology Bulletin",
+   "illustration": "kitchen"
+  },
+  {
+   "title": "Old friends want to hear from you",
+   "body": "People underestimated how much others appreciated a surprise text or call just to check in, especially from weaker ties.",
+   "try": "Message one person you have lost touch with. No reason needed.",
+   "source": "Liu, Rim, Min & Min, 2023, J Personality and Social Psychology",
+   "illustration": "phone"
+  },
+  {
+   "title": "Deep talk is less awkward than you fear",
+   "body": "In 12 experiments, deeper conversations with strangers felt less awkward and more connecting than people predicted.",
+   "try": "Swap one small-talk question for 'What's been on your mind lately?'",
+   "source": "Kardas, Kumar & Epley, 2021, J Personality and Social Psychology",
+   "illustration": "commute"
+  },
+  {
+   "title": "More people will help than you think",
+   "body": "In one set of studies, people overestimated by about 50% how many others they would need to ask before enough said yes.",
+   "try": "Ask directly, and in person if you can.",
+   "source": "Flynn & Lake, 2008, J Personality and Social Psychology",
+   "illustration": "calendar"
+  }
+ ],
+ "closing": {
+  "action": "Send this to the friend who replays every conversation.",
+  "accent": [
+   "replays"
+  ],
+  "kicker": "Save this for the next time you hesitate to reach out",
+  "illustration": "phone"
+ }
+}
