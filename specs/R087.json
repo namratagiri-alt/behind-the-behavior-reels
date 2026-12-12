@@ -1,0 +1,30 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R087",
+ "title": "Why you laugh more when you're not alone",
+ "series": "The Invisible Rules of Human Behavior",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "kitchen",
+   "say": "Why do we laugh at unfunny jokes?",
+   "data": {"lines": ["Laughing at", "unfunny jokes?"], "accent": ["unfunny"], "size": 108}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Your uncle's average joke at dinner gets a big laugh. Watch a funnier clip alone, and you barely smile.",
+   "data": {"messages": [{"from": "them", "text": "Dinner joke: everyone laughs", "meta": "Example"}, {"from": "me", "text": "Funny clip alone: silence"}]}},
+  {"role": "setup", "type": "split", "illustration": "kitchen",
+   "say": "One explanation from social psychology: laughter works less like a joke detector and more like a social signal.",
+   "data": {"left": {"label": "What we think", "text": "Joke detector"}, "right": {"label": "What it does", "text": "Social signal"}}},
+  {"role": "proof", "type": "bars",
+   "say": "In laughter diaries, students reported laughing over thirty times more often with others than alone.",
+   "data": {"title": "How often people laughed", "source": "Provine & Fischer 1989, Ethology", "bars": [{"label": "With others", "value": 1.0, "display": "30x+", "hi": true}, {"label": "Alone", "value": 0.034, "display": "1x"}], "footer": "Self-reported diaries"}},
+  {"role": "proof", "type": "stack", "illustration": "meeting",
+   "say": "And in everyday talk, only one or two laughs in ten followed anything joke-like. Laughter is also contagious, so one laugh pulls in the next.",
+   "data": {"items": ["Ordinary remark", "Someone laughs", "You laugh too"], "footer": "Provine 1993, 2000; Devereux & Ginsburg 2001"}},
+  {"role": "takeaway", "type": "question", "illustration": "park",
+   "say": "Next laugh, notice who's around. So, was it the joke, or the company?",
+   "data": {"text": "The joke, or the company?", "accent": ["the company?"], "kicker": "Send to the friend who laughs at your worst jokes", "size": 90}}
+ ],
+ "cover": {"headline": "Why you laugh more when you're not alone", "accent": ["not alone"], "sub": "Most laughter isn't about jokes."}
+}
