@@ -1,0 +1,120 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R012",
+ "title": "Why knowing it's a bad investment doesn't make leaving easy",
+ "series": "Two forces, one decision",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "You hate the movie. You still stay.",
+   "data": {
+    "lines": [
+     "Hate the movie?",
+     "You still stay."
+    ],
+    "accent": [
+     "stay."
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Twenty minutes in, it's awful. But the tickets cost five hundred rupees, so you sit through it.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "This movie is so bad",
+      "meta": "Example"
+     },
+     {
+      "from": "me",
+      "text": "We paid 500. Let's finish it."
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "money",
+   "say": "That's the sunk cost fallacy. One explanation: leaving feels wasteful, and quitting makes the loss feel final.",
+   "data": {
+    "left": {
+     "label": "Force 1",
+     "text": "Don't waste it"
+    },
+    "right": {
+     "label": "Force 2",
+     "text": "Quitting locks the loss"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "In one study, season ticket buyers randomly given discounts went to fewer plays than people who paid full price.",
+   "data": {
+    "title": "Plays attended, of first 5",
+    "source": "Arkes & Blumer 1985, OBHDP",
+    "bars": [
+     {
+      "label": "Paid full price",
+      "value": 0.822,
+      "display": "4.1",
+      "hi": true
+     },
+     {
+      "label": "Got a discount",
+      "value": 0.661,
+      "display": "3.3"
+     }
+    ],
+    "footer": "Gap faded after about six months"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "shelf",
+   "say": "Gym plans, courses, old projects. A review of nearly a hundred results finds the pull is real.",
+   "data": {
+    "items": [
+     "Unused gym plan",
+     "Half-done course",
+     "Stalled project"
+    ],
+    "footer": "Roth et al. 2015, meta-analysis"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Ask: if I hadn't paid, would I start this today? So, is it the movie keeping you, or the ticket?",
+   "data": {
+    "text": "The movie, or the ticket?",
+    "accent": [
+     "the ticket?"
+    ],
+    "kicker": "Send to the friend who never walks out",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why you can't walk out of a bad movie",
+  "accent": [
+   "walk out"
+  ],
+  "sub": "The sunk cost pull, explained."
+ }
+}
