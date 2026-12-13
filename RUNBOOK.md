@@ -326,3 +326,8 @@ Record the set used in the tracker so the weekly review can see which specific t
 
 ### When the account reaches 1,000 followers
 - Trial Reels (shown to non-followers first; Windsor create_video_post supports trial_params) become available. The weekly review should then propose using them for new formats and hook tests. Until then, do not set trial_params.
+
+## Current experiments (set by the weekly review of 13 Dec 2026; run 14 to 20 Dec 2026)
+Production runs apply these and note them in the row's Insights ("exp: ..."). The next weekly review reads the results and replaces this section.
+1. Hook type (all Reels this week): open on a concrete everyday scene, an object, person or moment the viewer can picture in the first line (models: R088 "Chimps skipped it. Kids copied it.", R092 "Who noticed the milk ran out?", R013 one-text chat). No abstract claim hooks ("One option exists to sell another") and no generic question hooks ("Why does X make you feel Y?"). Success measure: median 3-s skip rate below the 48% baseline (37 scheduled Reels, 25 Nov to 13 Dec). Record "exp: concrete-scene hook".
+2. Length (split by date, hook rule held constant): Reels on odd dates (15, 17, 19 Dec) target 30 to 34 s; Reels on even dates (14, 16, 18, 20 Dec) target 38 to 45 s, chosen to fit the topic within that band. Compare average watch percent and skip rate (about 7 posts each, signal only). Record "exp: short" or "exp: long".
