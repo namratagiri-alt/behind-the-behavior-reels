@@ -1,0 +1,30 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R101",
+ "title": "Why you shop faster when the loyalty card is almost full",
+ "series": "The Psychology of Buying",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "shelf",
+   "say": "Two stamps left. You came back sooner.",
+   "data": {"lines": ["Two stamps left.", "You came back sooner."], "accent": ["sooner."], "size": 86}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Your cafe card says eight of ten. Suddenly you're back on Thursday, not next week. Consumer psychology calls this the goal-gradient effect.",
+   "data": {"messages": [{"from": "them", "text": "8 of 10 stamps. 2 to go!", "meta": "Example"}, {"from": "me", "text": "Maybe one coffee today"}]}},
+  {"role": "setup", "type": "chain", "illustration": "calendar",
+   "say": "The decision you didn't notice: you see the gap, two feels tiny, effort speeds up, you buy sooner.",
+   "data": {"items": ["See the gap", "Two feels tiny", "Effort speeds up", "Buy sooner"]}},
+  {"role": "proof", "type": "bars",
+   "say": "In one well-known cafe study, members bought coffee more often the closer they got to a free one.",
+   "data": {"title": "How often members bought", "source": "Kivetz, Urminsky & Zheng 2006, JMR", "bars": [{"label": "Far from free coffee", "value": 0.7, "display": "Less often"}, {"label": "Near free coffee", "value": 1.0, "display": "More often", "hi": true}], "footer": "Field study, one cafe"}},
+  {"role": "proof", "type": "split", "illustration": "shelf",
+   "say": "The twist: a twelve-stamp card with two stamps already filled got finished faster than a plain ten-stamp card. Same ten coffees. It just felt closer.",
+   "data": {"left": {"label": "Plain card", "text": "0 of 10 stamps"}, "right": {"label": "Head start", "text": "2 of 12 stamps"}}},
+  {"role": "takeaway", "type": "question", "illustration": "money",
+   "say": "Next time a reward bar pulls you in, ask: would I buy this with no card? So, did you want the drink, or the stamp?",
+   "data": {"text": "The drink, or the stamp?", "accent": ["stamp?"], "kicker": "Send to the friend with five loyalty cards", "size": 96}}
+ ],
+ "cover": {"headline": "Why you shop faster when the card is almost full", "accent": ["almost full"], "sub": "Two stamps left changes the math in your head."}
+}
