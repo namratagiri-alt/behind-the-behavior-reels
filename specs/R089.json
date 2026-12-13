@@ -1,0 +1,30 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R089",
+ "title": "Why asking for advice can make you look more competent",
+ "series": "What Your Workplace Is Teaching You",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "desk",
+   "say": "Afraid asking makes you look incompetent?",
+   "data": {"lines": ["Asking looks", "incompetent?"], "accent": ["incompetent?"], "size": 108}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "You're new, stuck on a client deck. Asking for help at work feels like admitting you don't know.",
+   "data": {"messages": [{"from": "them", "text": "Deck due at 5", "meta": "Example"}, {"from": "me", "text": "I'll figure it out alone"}]}},
+  {"role": "setup", "type": "split", "illustration": "desk",
+   "say": "Same moment, two reactions. One person struggles quietly. The other asks a senior, what would you do?",
+   "data": {"left": {"label": "Stay quiet", "text": "Figure it out alone"}, "right": {"label": "Ask", "text": "What would you do?"}}},
+  {"role": "proof", "type": "bars",
+   "say": "In a set of experiments, people rated advice seekers as more competent than people who didn't ask, especially on hard tasks.",
+   "data": {"title": "Rated as more competent", "source": "Brooks, Gino & Schweitzer 2015, Management Science", "bars": [{"label": "Asked for advice", "value": 1.0, "display": "Higher", "hi": true}, {"label": "Didn't ask", "value": 0.72, "display": "Lower"}], "footer": "Lab experiments"}},
+  {"role": "proof", "type": "stack", "illustration": "meeting",
+   "say": "One explanation: being asked flatters the advisor. It helped most when people asked the person judging them, on a hard task, in that person's area. Easy questions gave no boost.",
+   "data": {"items": ["Hard task", "Ask the expert", "Ask them directly"], "footer": "Brooks, Gino & Schweitzer 2015"}},
+  {"role": "takeaway", "type": "question", "illustration": "desk",
+   "say": "Next time you're stuck, ask one specific question. So, did asking look weak, or smart?",
+   "data": {"text": "Weak, or smart?", "accent": ["smart?"], "kicker": "Send to the new joiner who never asks", "size": 96}}
+ ],
+ "cover": {"headline": "Why asking for advice can make you look smarter", "accent": ["look smarter"], "sub": "The fear is often misplaced."}
+}
