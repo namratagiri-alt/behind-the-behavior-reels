@@ -1,0 +1,120 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R097",
+ "title": "Why your neighbor's new car makes you spend",
+ "series": "Two Forces, One Decision",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "Neighbor's new car. Yours looks old.",
+   "data": {
+    "lines": [
+     "Neighbor's new car.",
+     "Yours looks old."
+    ],
+    "accent": [
+     "old."
+    ],
+    "size": 90
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "commute",
+   "say": "Psychology of money: we judge what we own by what we see nearby. Your car didn't change. The comparison did.",
+   "data": {
+    "left": {
+     "label": "Yesterday",
+     "text": "Your car: fine"
+    },
+    "right": {
+     "label": "Today",
+     "text": "Your car: old"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "money",
+   "say": "Then the chain: you see the upgrade, your normal shifts, your car starts to bug you, the showroom feels reasonable.",
+   "data": {
+    "items": [
+     "See the upgrade",
+     "Normal shifts",
+     "Old car bugs you",
+     "Showroom feels fine"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "In one large Dutch lottery study, next-door neighbors of winners, people who didn't even play, ended up with more car spending than similar non-players.",
+   "data": {
+    "title": "Car spending of non-players",
+    "source": "Kuhn et al. 2011, American Economic Review",
+    "bars": [
+     {
+      "label": "Other non-players",
+      "value": 0.7,
+      "display": "Lower"
+     },
+     {
+      "label": "Next door to winners",
+      "value": 1.0,
+      "display": "Higher",
+      "hi": true
+     }
+    ],
+    "footer": "Field study, Netherlands"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Outside home renovations rose too. Things other people can see. One explanation: visible purchases quietly reset what feels normal.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "B-wing just got a new SUV!",
+      "meta": "Society group, example"
+     },
+     {
+      "from": "me",
+      "text": "Ours is only five years old..."
+     }
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "park",
+   "say": "Before a big buy, ask: would I want this if nobody near me had one? So, is your car old, or just older than theirs?",
+   "data": {
+    "text": "Old, or just older than theirs?",
+    "accent": [
+     "theirs?"
+    ],
+    "kicker": "Send to the friend who copies every upgrade",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why your neighbor's new car makes you spend",
+  "accent": [
+   "makes you spend"
+  ],
+  "sub": "One lottery study found the spillover next door."
+ }
+}
