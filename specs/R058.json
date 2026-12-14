@@ -1,0 +1,132 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R058",
+ "title": "Why the 10% brain myth feels true",
+ "series": "Myth vs psychology",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "The film said you use ten percent.",
+   "data": {
+    "lines": [
+     "The film said:",
+     "you use 10%."
+    ],
+    "accent": [
+     "10%."
+    ],
+    "size": 90
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "desk",
+   "say": "One of the most repeated psychology facts is false. Over a day, nearly every brain region shows activity, even in sleep.",
+   "data": {
+    "left": {
+     "label": "Myth",
+     "text": "10% in use"
+    },
+    "right": {
+     "label": "Reality",
+     "text": "Nearly all regions active"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "phone",
+   "say": "Why does it feel true? Force one, repetition. What you hear often gets easier to process, and easy feels true.",
+   "data": {
+    "items": [
+     "Hear it",
+     "Hear it again",
+     "Feels familiar",
+     "Feels true"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "say": "In one survey of 242 teachers, about half believed it. Forty-eight percent in the UK, forty-six in the Netherlands.",
+   "data": {
+    "title": "Believed the 10% myth",
+    "source": "Dekker et al. 2012, Frontiers in Psychology",
+    "bars": [
+     {
+      "label": "UK teachers",
+      "value": 0.48,
+      "display": "48%",
+      "hi": true
+     },
+     {
+      "label": "Dutch teachers",
+      "value": 0.46,
+      "display": "46%"
+     }
+    ],
+    "footer": "Survey of 242 teachers"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "compare",
+   "illustration": "shelf",
+   "say": "Force two: knowing more doesn't fully protect you. Teachers with more brain knowledge tended to believe more myths.",
+   "data": {
+    "label": "Knowing more protects you?",
+    "old": "Yes",
+    "new": "Not fully",
+    "badge": "More knowledge, more myths"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "And lab studies suggest repetition can work even on people who know better.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Fun fact: we only use 10% of our brain!",
+      "meta": "Family group, example"
+     },
+     {
+      "from": "me",
+      "text": "Wait, really? I've heard that before..."
+     }
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "When a fact feels obvious, ask where you first heard it. So, did the film convince you, or did hearing it again?",
+   "data": {
+    "text": "The film, or the repeats?",
+    "accent": [
+     "repeats?"
+    ],
+    "kicker": "Send to the friend who still quotes the 10% line",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the 10% brain myth feels true",
+  "accent": [
+   "feels true"
+  ],
+  "sub": "Repetition makes a claim feel familiar, and familiar feels true."
+ }
+}
