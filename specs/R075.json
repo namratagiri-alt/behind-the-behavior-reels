@@ -1,0 +1,97 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R075",
+ "title": "Why small daily moments shape a relationship",
+ "series": "One small shift",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "Guess what happened! You said, hmm.",
+   "data": {
+    "lines": [
+     "\"Guess what happened!\"",
+     "You said \"hmm.\""
+    ],
+    "accent": [
+     "\"hmm.\""
+    ],
+    "size": 86
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Relationship psychology calls this a bid for connection: a small reach for attention. Here, it's good news, shared while you keep scrolling past it.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Guess what! My idea got picked today",
+      "meta": "Example"
+     },
+     {
+      "from": "me",
+      "text": "hmm nice"
+     }
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "In four studies, researchers looked at how people react to good news. Enthusiastic, curious replies were linked to more trust, intimacy and satisfaction.",
+   "data": {
+    "left": {
+     "label": "Quiet reply",
+     "text": "\"Nice.\""
+    },
+    "right": {
+     "label": "Curious reply",
+     "text": "\"Wait, tell me everything!\""
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "night",
+   "say": "Grand gestures come a few times a year. These small replies come every single day.",
+   "data": {
+    "items": [
+     "Small news",
+     "Your reply",
+     "Every day",
+     "Adds up"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "park",
+   "say": "Next time, look up and ask one question. So, was it hmm, or tell me more?",
+   "data": {
+    "text": "\"Hmm,\" or \"tell me more\"?",
+    "accent": [
+     "more\"?"
+    ],
+    "kicker": "Send to the person you'll ask tonight",
+    "size": 92
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why small daily moments shape a relationship",
+  "accent": [
+   "small daily moments"
+  ],
+  "sub": "\"Hmm\" or \"tell me more\" adds up."
+ }
+}
