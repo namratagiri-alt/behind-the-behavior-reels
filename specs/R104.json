@@ -1,0 +1,107 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R104",
+ "title": "Why free shipping makes you add more to the cart",
+ "series": "The psychology of buying",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "Your cart is fifty rupees short.",
+   "data": {
+    "lines": [
+     "Rs 50 short of",
+     "free delivery."
+    ],
+    "accent": [
+     "free delivery."
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "So you add a three hundred rupee item to skip a forty-nine rupee fee. In consumer psychology, one explanation is the zero-price effect.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Add Rs 50 more for FREE delivery!",
+      "meta": "Example"
+     },
+     {
+      "from": "me",
+      "text": "*adds a Rs 300 item*"
+     }
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "shelf",
+   "say": "In one study, a chocolate dropped from one cent to free. The share choosing it jumped from 27 to 69 percent.",
+   "data": {
+    "title": "Chose the cheaper chocolate",
+    "source": "Shampanier, Mazar & Ariely 2007",
+    "bars": [
+     {
+      "label": "Price: 1 cent",
+      "value": 0.27,
+      "display": "27%"
+     },
+     {
+      "label": "Price: free",
+      "value": 0.69,
+      "display": "69%",
+      "hi": true
+     }
+    ],
+    "footer": "Real purchases, 398 people, US"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "money",
+   "say": "Free doesn't feel cheaper. It feels like no downside. And retail studies suggest delivery thresholds lift sales.",
+   "data": {
+    "left": {
+     "label": "Pay the fee",
+     "text": "Rs 49"
+    },
+    "right": {
+     "label": "Get it free",
+     "text": "Rs 300 more"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "shelf",
+   "say": "Before you top up, ask: would I buy this item today anyway? So, was it free delivery, or a three hundred rupee fee?",
+   "data": {
+    "text": "Free, or Rs 300?",
+    "accent": [
+     "Rs 300?"
+    ],
+    "kicker": "Send to the friend who always tops up",
+    "size": 96
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why free shipping makes you add more to the cart",
+  "accent": [
+   "free shipping"
+  ],
+  "sub": "Rs 50 short of free delivery?"
+ }
+}
