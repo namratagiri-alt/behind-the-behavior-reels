@@ -1,0 +1,133 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R102",
+ "title": "Why your voice sounds different in recordings",
+ "series": "Have you wondered?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "You replay your own voice note.",
+   "data": {
+    "lines": [
+     "You replay your",
+     "own voice note."
+    ],
+    "accent": [
+     "voice"
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You send it to the family group, then think: that's not me.",
+   "data": {
+    "messages": [
+     {
+      "from": "me",
+      "text": "Voice note, 0:14",
+      "meta": "Family group, example"
+     },
+     {
+      "from": "me",
+      "text": "Wait, is that how I sound?"
+     },
+     {
+      "from": "them",
+      "text": "That's just your voice!"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "desk",
+   "say": "Your voice sounds different in recordings because you hear yourself two ways: through the air, and through your skull.",
+   "data": {
+    "left": {
+     "label": "Through air",
+     "text": "Everyone hears this"
+    },
+    "right": {
+     "label": "Through bone",
+     "text": "Only you hear this"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "Bone adds low tones, so you sound deeper to yourself. Recordings drop that.",
+   "data": {
+    "items": [
+     "Skull adds low tones",
+     "You sound deeper to you",
+     "Recording drops them",
+     "It sounds strange"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "shelf",
+   "say": "The second force is familiarity. In a 1977 study, people preferred their mirror photo, the face they see daily. Their friends preferred the true photo, the one they knew.",
+   "data": {
+    "left": {
+     "label": "You picked",
+     "text": "Mirror photo"
+    },
+    "right": {
+     "label": "Friends picked",
+     "text": "True photo"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "night",
+   "say": "One explanation: you like the version you know best, the one inside your head. Everyone else knows the recorded one.",
+   "data": {
+    "items": [
+     "Sound changes",
+     "Familiar wins"
+    ],
+    "footer": "The cringe is a mismatch",
+    "accent": [
+     "mismatch"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "phone",
+   "say": "Play a few voice notes in a row; familiarity may soften the cringe. So which voice is really you?",
+   "data": {
+    "text": "Which voice is really you?",
+    "accent": [
+     "you?"
+    ],
+    "kicker": "Send to the friend who never sends voice notes",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why your voice sounds wrong in recordings",
+  "accent": [
+   "wrong"
+  ],
+  "sub": "You replay your own voice note."
+ }
+}
