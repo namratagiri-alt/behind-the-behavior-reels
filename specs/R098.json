@@ -1,0 +1,126 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R098",
+ "title": "Why a small yes makes the big favor easier to agree to",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "It started with one small form.",
+   "data": {
+    "lines": [
+     "It started with",
+     "one small form."
+    ],
+    "accent": [
+     "form."
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Your aunt asks you to check one form. Easy yes. A week later, it's the whole application.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Can you just check one form?",
+      "meta": "Family group, example"
+     },
+     {
+      "from": "me",
+      "text": "Sure!"
+     },
+     {
+      "from": "them",
+      "text": "Can you fill the whole application?",
+      "meta": "A week later"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Persuasion psychology calls this the foot in the door. One explanation: a small yes makes you see yourself as a helper, so no feels out of character.",
+   "data": {
+    "items": [
+     "Small yes",
+     "\"I'm a helper\"",
+     "No feels wrong",
+     "Bigger yes"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "kitchen",
+   "say": "In a classic study, homeowners were asked to put a big safe driving sign on their lawn. About seventeen percent agreed. If they had first said yes to a tiny sign, seventy six percent did.",
+   "data": {
+    "title": "Agreed to a big lawn sign",
+    "source": "Freedman & Fraser 1966, JPSP",
+    "bars": [
+     {
+      "label": "Asked cold",
+      "value": 0.167,
+      "display": "17%"
+     },
+     {
+      "label": "After a tiny sign",
+      "value": 0.76,
+      "display": "76%",
+      "hi": true
+     }
+    ],
+    "footer": "Small groups, California"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "Later reviews suggest the effect is real but usually smaller, and it depends on the situation.",
+   "data": {
+    "left": {
+     "label": "Classic study",
+     "text": "Big jump"
+    },
+    "right": {
+     "label": "Later reviews",
+     "text": "Often smaller"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "So treat each request as new. Would I say yes if this came first? Was it really one form, or one small yes?",
+   "data": {
+    "text": "One form, or one small yes?",
+    "accent": [
+     "yes?"
+    ],
+    "kicker": "Send to the friend who can't say no to relatives",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why a small yes makes the big favor easier",
+  "accent": [
+   "small yes"
+  ],
+  "sub": "It started with one small form."
+ }
+}
