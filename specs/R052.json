@@ -1,0 +1,102 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R052",
+ "title": "Why groups miss what each member knows",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "Four colleagues. Four different clues.",
+   "data": {
+    "lines": [
+     "Four colleagues.",
+     "Four different clues."
+    ],
+    "accent": [
+     "Four different clues."
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "In workplace psychology, this is called a hidden profile. And the meeting circles what everyone already knows.",
+   "data": {
+    "left": {
+     "label": "Everyone knows",
+     "text": "Gets repeated"
+    },
+    "right": {
+     "label": "Only you know",
+     "text": "Stays unsaid"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Shared facts feel safer to say, and others nod, so they get repeated. The one clue only you hold never comes up.",
+   "data": {
+    "items": [
+     "Shared fact",
+     "Others nod",
+     "Repeat it",
+     "Your clue unsaid"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In a classic study, groups with all the facts picked the best candidate 83 percent of the time. When the facts were split among members, only 18 percent did.",
+   "data": {
+    "title": "Picked the best candidate",
+    "source": "Stasser & Titus 1985, JPSP",
+    "bars": [
+     {
+      "label": "All facts shared",
+      "value": 0.83,
+      "display": "83%"
+     },
+     {
+      "label": "Facts split up",
+      "value": 0.18,
+      "display": "18%",
+      "hi": true
+     }
+    ],
+    "footer": "4-person student groups"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "meeting",
+   "say": "Next meeting, ask each person for one thing only they know. Which clue is still in the room?",
+   "data": {
+    "text": "Which clue is still unsaid?",
+    "accent": [
+     "unsaid?"
+    ],
+    "kicker": "Send to whoever runs your Monday meeting",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why groups miss what each member knows",
+  "accent": [
+   "each member knows"
+  ],
+  "sub": "The answer was in the room."
+ }
+}
