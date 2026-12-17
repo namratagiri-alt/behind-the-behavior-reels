@@ -1,0 +1,102 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R100",
+ "title": "Why you buy the same coffee without deciding to",
+ "series": "Your brain is not broken",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "Same chai stall. Same order.",
+   "data": {
+    "lines": [
+     "Same chai stall.",
+     "Same order."
+    ],
+    "accent": [
+     "Same order."
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "You didn't really choose it today. In habit psychology, one explanation is cues. Same walk, same time, same stall, so the order almost places itself.",
+   "data": {
+    "items": [
+     "Same walk",
+     "Same time",
+     "Same stall",
+     "Same order"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "calendar",
+   "say": "In diary studies, about 43 percent of everyday actions were habits, often done while people were thinking about something else.",
+   "data": {
+    "title": "Everyday actions in diaries",
+    "source": "Wood, Quinn & Kashy 2002, JPSP",
+    "bars": [
+     {
+      "label": "Habitual",
+      "value": 0.43,
+      "display": "43%",
+      "hi": true
+     },
+     {
+      "label": "Not habitual",
+      "value": 0.57,
+      "display": "57%"
+     }
+    ],
+    "footer": "Student diaries, US"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "And when students moved to a new university, old habits lasted mainly where the setting stayed the same.",
+   "data": {
+    "left": {
+     "label": "Same setting",
+     "text": "Habit stays"
+    },
+    "right": {
+     "label": "New setting",
+     "text": "Habit slips"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "This week, change one cue, like your route. Then ask: did you choose that chai, or did your walk?",
+   "data": {
+    "text": "Your choice, or your route?",
+    "accent": [
+     "route?"
+    ],
+    "kicker": "Send to your daily chai partner",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why you buy the same chai without deciding to",
+  "accent": [
+   "without deciding"
+  ],
+  "sub": "Same stall. Same order."
+ }
+}
