@@ -1,0 +1,65 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R103",
+ "title": "Why kids keep asking why",
+ "series": "Inside the parent-child dynamic",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "The school drive. Why? Why? Why?",
+   "data": {"lines": ["The school drive.", "Why? Why? Why?"], "accent": ["Why?"], "size": 100}
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Why is the sky blue? Because it is. But why? It can feel like stalling.",
+   "data": {"messages": [
+     {"text": "Why is the sky blue?", "meta": "Back seat"},
+     {"text": "Because it is.", "from": "me", "meta": "Driver"},
+     {"text": "But why?", "meta": "Back seat"}
+   ]}
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "park",
+   "say": "Parenting psychology research suggests another reading. Many why questions are a search for a real reason.",
+   "data": {"left": {"label": "Looks like", "text": "Stalling"}, "right": {"label": "Research suggests", "text": "A search for reasons"}}
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "desk",
+   "say": "Researchers analyzed over three thousand questions from young children at home, then tested forty two preschoolers in a lab.",
+   "data": {"items": ["3,162 questions at home", "42 preschoolers in a lab", "Ages 2 to 5"], "footer": "Frazier, Gelman & Wellman 2009, Child Development", "accent": []}
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "After a real explanation, kids more often agreed or asked something new. After a non answer, they asked again, or offered their own reason.",
+   "data": {"left": {"label": "Real reason", "text": "Agree or ask more"}, "right": {"label": "Non-answer", "text": "Ask again"}}
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "So the repeat may be a signal. The answer did not land yet.",
+   "data": {"items": ["Non-answer", "Same why", "Again", "Again"]}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "park",
+   "say": "Try one simple real reason, or say, let's find out together. So, on the school drive, which why keeps coming back?",
+   "data": {"text": "Which 'why' keeps coming back?", "accent": ["back?"], "kicker": "Send to a parent on why number 40", "size": 84}
+  }
+ ],
+ "cover": {"headline": "Why kids keep asking why", "accent": ["why"], "sub": "It may not be stalling."}
+}
