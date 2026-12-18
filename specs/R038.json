@@ -1,0 +1,128 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R038",
+ "title": "Why happy couples still fight",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "An hour late. Dinner's gone cold.",
+   "data": {
+    "lines": [
+     "An hour late.",
+     "Dinner's gone cold."
+    ],
+    "accent": [
+     "cold."
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Why couples fight so differently often starts with the first line. You never think about me. Or, I got worried when you didn't text.",
+   "data": {
+    "messages": [
+     {
+      "text": "You never think about me.",
+      "meta": "Opener A"
+     },
+     {
+      "text": "I got worried when you didn't text.",
+      "from": "me",
+      "meta": "Opener B"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "One attacks the person, so they defend. The other names a feeling, so they can answer.",
+   "data": {
+    "left": {
+     "label": "Opener A",
+     "text": "Attacks the person"
+    },
+    "right": {
+     "label": "Opener B",
+     "text": "Names a feeling"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "calendar",
+   "say": "In a study of 124 newlywed couples, the first three minutes of a disagreement were linked to who was still married six years later.",
+   "data": {
+    "items": [
+     "124 newlywed couples",
+     "First 3 minutes",
+     "Linked to year 6"
+    ],
+    "footer": "Carrère & Gottman 1999, Family Process",
+    "accent": []
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "night",
+   "say": "And arguing itself isn't the problem. In an older study, open disagreement went with gains years later.",
+   "data": {
+    "left": {
+     "label": "Arguing",
+     "text": "Not the problem"
+    },
+    "right": {
+     "label": "Disagreeing",
+     "text": "Gains years later"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "What went with decline was defensiveness, stubbornness and withdrawal.",
+   "data": {
+    "items": [
+     "Defensiveness",
+     "Stubbornness",
+     "Withdrawal",
+     "Decline"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Start with I felt, plus one thing you need. So, an hour late. Which opener is yours?",
+   "data": {
+    "text": "An hour late. Which opener is yours?",
+    "accent": [
+     "yours?"
+    ],
+    "kicker": "Send to your partner before the next one",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why happy couples still fight",
+  "accent": [
+   "still fight"
+  ],
+  "sub": "It starts with the first line."
+ }
+}
