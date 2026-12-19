@@ -1,0 +1,73 @@
+{
+ "id": "C004",
+ "title": "Habit psychology: 7 rules that don't rely on willpower",
+ "series": "One small shift",
+ "cover": {
+  "headline": "Habit psychology: 7 rules that don't rely on willpower",
+  "accent": [
+   "habit",
+   "willpower"
+  ],
+  "sub": "Research suggests habits run on cues and context more than motivation",
+  "illustration": "desk"
+ },
+ "items": [
+  {
+   "title": "Habits start with a cue",
+   "body": "Research suggests habits are triggered by cues like a place, a time or the action before, often before you consciously decide.",
+   "try": "Note what happens right before the habit you want to change.",
+   "source": "Wood & Runger, 2016, Annual Review of Psychology",
+   "illustration": "kitchen"
+  },
+  {
+   "title": "A new setting loosens old habits",
+   "body": "When students changed universities, old habits mostly survived only if the new setting resembled the old one.",
+   "try": "New job, new home or a trip? Set up the habit you want in week one.",
+   "source": "Wood, Tam & Witt, 2005, J Personality and Social Psychology",
+   "illustration": "commute"
+  },
+  {
+   "title": "Make the better choice the default",
+   "body": "When one company auto-enrolled new hires in its retirement plan, participation rose from 37% to 86%. Most people kept the default.",
+   "try": "Set one good choice to happen automatically, like a salary-day transfer.",
+   "source": "Madrian & Shea, 2001, Quarterly Journal of Economics",
+   "illustration": "money"
+  },
+  {
+   "title": "Decide when and where in advance",
+   "body": "A review of 94 studies found that if-then plans had a medium-to-large effect on reaching goals.",
+   "try": "Finish this line: When I ___, I will ___.",
+   "source": "Gollwitzer & Sheeran, 2006, Adv. Experimental Social Psychology",
+   "illustration": "desk"
+  },
+  {
+   "title": "Pair a 'should' with a 'want'",
+   "body": "People who could hear gripping audiobooks only at the gym went more often at first. The effect faded over the weeks.",
+   "try": "Save one podcast or show for the task you keep avoiding.",
+   "source": "Milkman, Minson & Volpp, 2014, Management Science",
+   "illustration": "phone"
+  },
+  {
+   "title": "Track it where you can see it",
+   "body": "Across 138 studies, monitoring progress helped people reach goals, more so when it was written down or shared.",
+   "try": "Mark a calendar every day you do it.",
+   "source": "Harkin et al., 2016, Psychological Bulletin",
+   "illustration": "calendar"
+  },
+  {
+   "title": "Expect weeks, not 21 days",
+   "body": "In one study, a new daily behavior took a median of 66 days to feel automatic (range 18 to 254). Missing one day did not undo progress.",
+   "try": "Missed a day? Restart tomorrow, not next Monday.",
+   "source": "Lally et al., 2010, European J Social Psychology",
+   "illustration": "park"
+  }
+ ],
+ "closing": {
+  "action": "Send this to the friend already planning a fresh start in January.",
+  "accent": [
+   "January"
+  ],
+  "kicker": "Save this before you set your New Year goals",
+  "illustration": "night"
+ }
+}
