@@ -1,0 +1,111 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R006",
+ "title": "Why a manager's silence feels worse than criticism",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "Seen at four oh two. No reply.",
+   "data": {
+    "lines": [
+     "Seen 4:02 pm.",
+     "No reply."
+    ],
+    "accent": [
+     "reply."
+    ],
+    "size": 104
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "desk",
+   "say": "You sent your manager the deck an hour ago. Now silence feels worse than bad feedback at work.",
+   "data": {
+    "messages": [
+     {
+      "text": "Sent the deck. Thoughts?",
+      "from": "me",
+      "meta": "You, 4:01 pm"
+     },
+     {
+      "text": "Seen 4:02 pm",
+      "meta": "Manager"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "Same silence, two readings. One explanation: not knowing is the stressful part.",
+   "data": {
+    "left": {
+     "label": "You read",
+     "text": "She hated it"
+    },
+    "right": {
+     "label": "Could be",
+     "text": "She's in a meeting"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "night",
+   "say": "In one lab study, forty five adults kept guessing if a rock hid a snake, which meant an electric shock. The odds kept shifting.",
+   "data": {
+    "items": [
+     "45 adults",
+     "Snake under the rock?",
+     "Snake = electric shock"
+    ],
+    "footer": "de Berker et al. 2016, Nature Communications",
+    "accent": []
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Their stress, pupils and sweat response all tracked uncertainty. Stress peaked when the guess felt fifty fifty.",
+   "data": {
+    "items": [
+     "50/50 guess",
+     "Most uncertain",
+     "Most stress"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "phone",
+   "say": "So ask one clear question, like, any changes by Friday? Seen, no reply. What are you reading into it?",
+   "data": {
+    "text": "Seen. No reply. What are you reading into it?",
+    "accent": [
+     "reading"
+    ],
+    "kicker": "Send to the colleague rereading a seen message",
+    "size": 80
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why silence feels worse than criticism",
+  "accent": [
+   "silence"
+  ],
+  "sub": "Not knowing is the hard part."
+ }
+}
