@@ -1,0 +1,108 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R021",
+ "title": "Why you never return the plate empty",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "You never return the plate empty.",
+   "data": {
+    "lines": [
+     "Never return",
+     "the plate empty."
+    ],
+    "accent": [
+     "empty."
+    ],
+    "size": 104
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "A neighbor sends over sweets. Nobody asked for anything back, yet an empty plate would feel rude.",
+   "data": {
+    "left": {
+     "label": "They gave",
+     "text": "Sweets, unasked"
+    },
+    "right": {
+     "label": "You feel",
+     "text": "I owe them"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "shelf",
+   "say": "Persuasion psychology calls this the reciprocity norm. A gift creates a small debt we want to clear.",
+   "data": {
+    "items": [
+     "A gift",
+     "A felt debt",
+     "An urge to repay"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "money",
+   "say": "In restaurant field experiments, diners who got a small chocolate with the bill left bigger tips than diners who got nothing.",
+   "data": {
+    "items": [
+     "Bill arrives",
+     "Plus a chocolate",
+     "Bigger tip"
+    ],
+    "footer": "Strohmetz et al. 2002, J Applied Social Psychology",
+    "accent": []
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "Was it just a good mood? The researchers argue a felt debt to repay explains it better.",
+   "data": {
+    "left": {
+     "label": "Maybe",
+     "text": "Good mood"
+    },
+    "right": {
+     "label": "Better fit",
+     "text": "Felt debt"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "shelf",
+   "say": "Next free sample, ask: do I want this, or just want to repay? What's the last plate you couldn't return empty?",
+   "data": {
+    "text": "Do I want it, or just want to repay?",
+    "accent": [
+     "repay?"
+    ],
+    "kicker": "Send to your free-sample friend",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why you never return the plate empty",
+  "accent": [
+   "empty"
+  ],
+  "sub": "The quiet rule behind every gift"
+ }
+}
