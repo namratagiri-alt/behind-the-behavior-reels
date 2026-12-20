@@ -1,0 +1,126 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R061",
+ "title": "Why people quit long before they resign",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "A recruiter texts you on Tuesday.",
+   "data": {
+    "lines": [
+     "A recruiter texts",
+     "you on Tuesday."
+    ],
+    "accent": [
+     "Tuesday."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You reply, not looking. Three months later, you resign. The quitting may have started that Tuesday.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Open to a new role?",
+      "meta": "Tuesday, example"
+     },
+     {
+      "from": "me",
+      "text": "Not looking, thanks!"
+     },
+     {
+      "from": "me",
+      "text": "Resignation letter attached.",
+      "meta": "Three months later"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Workplace psychology calls this the unfolding model of turnover. A shock makes you ask: does this job still fit? Then quiet comparing starts.",
+   "data": {
+    "items": [
+     "A shock",
+     "Does this still fit?",
+     "Quiet comparing",
+     "Resignation"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "meeting",
+   "say": "In one study of accountants, seventy percent of those who quit recalled a specific shock first. In a survey of nearly two thousand people, fifty eight percent of leavers did.",
+   "data": {
+    "title": "Recalled a shock first",
+    "source": "Lee et al. 1999; Holtom & Inderrieden 2006",
+    "bars": [
+     {
+      "label": "Accountants who quit",
+      "value": 0.7,
+      "display": "70%",
+      "hi": true
+     },
+     {
+      "label": "Leavers, 1,898-person survey",
+      "value": 0.58,
+      "display": "58%"
+     }
+    ],
+    "footer": "Self-reported, looking back"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "calendar",
+   "say": "The surprise? In the big survey, about three in four shocks were good news, like an unexpected offer. Not a bad day.",
+   "data": {
+    "left": {
+     "label": "We assume",
+     "text": "A bad day"
+    },
+    "right": {
+     "label": "Often",
+     "text": "Good news"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "So when a job thought won't leave, name the moment it started. Was it the resignation, or the Tuesday text?",
+   "data": {
+    "text": "The resignation, or the Tuesday text?",
+    "accent": [
+     "Tuesday"
+    ],
+    "kicker": "Send to the coworker who's 'not looking'",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why people quit long before they resign",
+  "accent": [
+   "long before"
+  ],
+  "sub": "It started with one Tuesday text."
+ }
+}
