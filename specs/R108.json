@@ -1,0 +1,117 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R108",
+ "title": "Why everyone on the team thinks they did the most",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "The project's done. Everyone carried it.",
+   "data": {
+    "lines": [
+     "The project's done.",
+     "Everyone carried it."
+    ],
+    "accent": [
+     "Everyone"
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "desk",
+   "say": "Ask each teammate privately how much they did. Add it up. It often passes one hundred percent.",
+   "data": {
+    "left": {
+     "label": "You remember",
+     "text": "Your late nights"
+    },
+    "right": {
+     "label": "You missed",
+     "text": "Their late nights"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "night",
+   "say": "Nobody has to be lying. Your own effort is vivid in memory. Theirs mostly happened where you could not see it.",
+   "data": {
+    "items": [
+     "Your effort: vivid",
+     "Theirs: unseen",
+     "Your share feels bigger"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "meeting",
+   "say": "In one study, groups of three claimed one hundred four percent in total. Groups of six claimed one hundred fourteen.",
+   "data": {
+    "title": "Total credit claimed",
+    "source": "Schroeder, Caruso & Epley 2016",
+    "bars": [
+     {
+      "label": "3-person groups",
+      "value": 0.69,
+      "display": "104%"
+     },
+     {
+      "label": "6-person groups",
+      "value": 0.76,
+      "display": "114%",
+      "hi": true
+     }
+    ],
+    "footer": "Museum visitors, team task"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "It shows up at home too. In a classic study, couples rating their share of chores often added up past one hundred percent.",
+   "data": {
+    "left": {
+     "label": "Partner one",
+     "text": "I do most"
+    },
+    "right": {
+     "label": "Partner two",
+     "text": "No, I do"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "Before you say I did most of it, name one thing each teammate did. So who really carried it?",
+   "data": {
+    "text": "So who really carried it?",
+    "accent": [
+     "carried"
+    ],
+    "kicker": "Send to your group project team",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why everyone thinks they did the most",
+  "accent": [
+   "did the most"
+  ],
+  "sub": "The math never adds up to 100%."
+ }
+}
