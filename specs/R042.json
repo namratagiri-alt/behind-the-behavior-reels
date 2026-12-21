@@ -1,0 +1,114 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R042",
+ "title": "Why you procrastinate when a task feels unclear",
+ "series": "Psychology you can use",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "Your to-do list says: fix the deck.",
+   "data": {
+    "lines": [
+     "Your to-do list:",
+     "\"Fix the deck.\""
+    ],
+    "accent": [
+     "fix",
+     "deck"
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You say sure. Then you tidy your inbox instead. So why do you procrastinate on this one?",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Can you fix the deck before Friday?",
+      "meta": "Example"
+     },
+     {
+      "from": "me",
+      "text": "Sure!"
+     },
+     {
+      "from": "them",
+      "text": "Inbox: 0 unread",
+      "meta": "One hour later"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Research suggests a task with no clear structure feels more unpleasant, and we tend to put off what feels unpleasant.",
+   "data": {
+    "items": [
+     "No clear structure",
+     "Feels unpleasant",
+     "Put off"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "meeting",
+   "say": "Across ninety four studies, if-then plans helped people follow through on goals.",
+   "data": {
+    "items": [
+     "If: a set moment",
+     "Then: one first move"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "calendar",
+   "say": "The plan names the moment and the first move. If it's ten a.m., then I rewrite the title on slide three.",
+   "data": {
+    "left": {
+     "label": "Vague",
+     "text": "Fix the deck"
+    },
+    "right": {
+     "label": "If-then",
+     "text": "10 am: rewrite slide 3 title"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "Shrink it to one first step. Send this to the colleague who says, I'll start tomorrow. So, what's your fix the deck?",
+   "data": {
+    "text": "What's your \"fix the deck\"?",
+    "accent": [
+     "deck"
+    ],
+    "kicker": "Send to the colleague who'll \"start tomorrow\"",
+    "size": 78
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why you put off the vague task",
+  "accent": [
+   "vague"
+  ],
+  "sub": "Shrink it to one step"
+ }
+}
