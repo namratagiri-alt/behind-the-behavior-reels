@@ -1,0 +1,82 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R106",
+ "title": "Why angry posts travel further than calm ones",
+ "series": "Have you wondered?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "The angry message gets forwarded first.",
+   "data": {
+    "lines": ["The angry message", "gets forwarded first."],
+    "accent": ["angry"],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "phone",
+   "say": "Same water cut, two messages. One calm, one furious. Guess which one the group passes on.",
+   "data": {
+    "left": {"label": "Calm", "text": "Water off till 6 pm"},
+    "right": {"label": "Furious", "text": "This is shameful!"}
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "night",
+   "say": "One explanation is moral contagion. Words like unfair and shameful help a post spread.",
+   "data": {
+    "items": ["Moral words", "Strong feeling", "More forwards"]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "phone",
+   "say": "Across twenty seven studies, each extra moral emotional word made a post about twelve percent more likely to be shared.",
+   "data": {
+    "title": "Chance a post is shared",
+    "source": "Brady et al. 2025, PNAS Nexus",
+    "bars": [
+     {"label": "Baseline post", "value": 0.62, "display": "1x"},
+     {"label": "+1 moral-emotional word", "value": 0.70, "display": "+12%", "hi": true}
+    ],
+    "footer": "Meta-analysis, 27 studies, mostly X/Twitter"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "night",
+   "say": "And research suggests likes on outrage teach people to post more of it.",
+   "data": {
+    "items": ["Angry post", "Likes", "Angrier next post"]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "phone",
+   "say": "Before forwarding, ask: facts or feelings? Send this to the friend who forwards everything. So which message are you passing on?",
+   "data": {
+    "text": "Which message are you passing on?",
+    "accent": ["passing on"],
+    "kicker": "Send to the friend who forwards everything",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the angry message gets forwarded",
+  "accent": ["angry"],
+  "sub": "Facts or feelings?"
+ }
+}
