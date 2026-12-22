@@ -1,0 +1,91 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R105",
+ "title": "Why you start clapping when others do",
+ "series": "The invisible rules of human behavior",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "One person clapped. Then everyone did.",
+   "data": {
+    "lines": [
+     "One person clapped.",
+     "Then everyone did."
+    ],
+    "accent": [
+     "everyone"
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "meeting",
+   "say": "Annual day, the last speech ends. A few hands start, the hall swells, then it all stops at once.",
+   "data": {
+    "items": [
+     "A few hands",
+     "The hall swells",
+     "Sudden stop"
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "say": "It's why we follow the crowd. In one study, your chance of starting rose with how many were already clapping, not who sat beside you.",
+   "data": {
+    "left": {
+     "label": "Not this",
+     "text": "Who sits beside you"
+    },
+    "right": {
+     "label": "This",
+     "text": "How many already clap"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "desk",
+   "say": "Stopping spread the same way, and some people were reliably quicker to start or stop. So the researchers' model suggests applause length can vary a lot, even when the talks are equally good.",
+   "data": {
+    "items": [
+     "Starting spreads",
+     "Stopping spreads",
+     "Length isn't quality"
+    ],
+    "footer": "Mann et al. 2013, J R Soc Interface",
+    "accent": []
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "meeting",
+   "say": "Next time, notice the moment you start clapping. Were you reacting to the talk, or the room?",
+   "data": {
+    "text": "The talk, or the room?",
+    "accent": [
+     "room"
+    ],
+    "kicker": "Save this for your next town hall",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why you clap when everyone claps",
+  "accent": [
+   "everyone"
+  ],
+  "sub": "The talk, or the room?"
+ }
+}
