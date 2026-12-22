@@ -1,0 +1,109 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R066",
+ "title": "You're not fighting about the dishes",
+ "series": "Two forces, one decision",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "That dishes fight isn't about dishes.",
+   "data": {
+    "lines": [
+     "That dishes fight",
+     "isn't about dishes."
+    ],
+    "accent": [
+     "isn't"
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "When couples fight over chores, research points to two forces. Fairness, and feeling seen.",
+   "data": {
+    "left": {
+     "label": "Force one",
+     "text": "Is this fair?"
+    },
+    "right": {
+     "label": "Force two",
+     "text": "Does anyone notice?"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "stack",
+   "illustration": "calendar",
+   "say": "Much of the load is invisible. Noticing the soap is low. Planning. Deciding. Checking.",
+   "data": {
+    "items": [
+     "Noticing",
+     "Planning",
+     "Deciding",
+     "Checking"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "compare",
+   "say": "In a study of three hundred eighty-nine couples, the sense of fairness, not the exact split, was linked to conflict.",
+   "data": {
+    "label": "What went with conflict?",
+    "old": "The exact split",
+    "new": "Fairness",
+    "badge": "Mikula et al. 2011"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "So, you never help, can mean, I feel alone running this. And feeling appreciated is linked to staying committed.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "You never help.",
+      "meta": "What's said"
+     },
+     {
+      "from": "me",
+      "text": "I feel alone running this home.",
+      "meta": "What's meant"
+     }
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Today, name one invisible task your partner handles, and thank them. So what's your dishes fight really about?",
+   "data": {
+    "text": "What's your dishes fight really about?",
+    "accent": [
+     "really"
+    ],
+    "kicker": "Save this for your next sink standoff",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "You're not fighting about the dishes",
+  "accent": [
+   "dishes"
+  ],
+  "sub": "It's about fairness, and feeling seen."
+ }
+}
