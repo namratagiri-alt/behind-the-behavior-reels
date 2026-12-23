@@ -1,0 +1,119 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R107",
+ "title": "Why one quick reply breaks your focus",
+ "series": "Your brain at work",
+ "cover": {
+  "headline": "Why one quick reply breaks your focus",
+  "accent": [
+   "quick reply"
+  ],
+  "sub": "The reply, or the unfinished task?"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "One quick reply. Focus gone.",
+   "data": {
+    "lines": [
+     "One quick reply.",
+     "Focus gone."
+    ],
+    "accent": [
+     "Focus gone."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You're mid-report. Your manager pings: quick question?",
+   "data": {
+    "messages": [
+     {
+      "text": "Quick question?",
+      "meta": "Manager, 4:12 pm"
+     },
+     {
+      "from": "me",
+      "text": "Sure, one sec"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "desk",
+   "say": "You reply, but your head stays on the report. Workplace psychology calls this attention residue.",
+   "data": {
+    "left": {
+     "label": "On screen",
+     "text": "The reply"
+    },
+    "right": {
+     "label": "In your head",
+     "text": "The half-done report"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "So the reply comes out rushed. Then, back on the report, you reread the same paragraph three times.",
+   "data": {
+    "items": [
+     "Report half-done",
+     "Rushed reply",
+     "Same paragraph, again"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "meeting",
+   "say": "In lab studies, leaving a task unfinished hurt performance on the next one. A short plan, where to restart and what's left, reduced the residue.",
+   "data": {
+    "title": "Attention residue",
+    "source": "Leroy 2009, OBHDP; Leroy & Glomb 2018, Org Science",
+    "bars": [
+     {
+      "label": "Switched, no plan",
+      "value": 1.0,
+      "display": "Higher"
+     },
+     {
+      "label": "Short plan first",
+      "value": 0.5,
+      "display": "Lower",
+      "hi": true
+     }
+    ],
+    "footer": "Lab studies; direction only"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "phone",
+   "say": "Before you switch, write one line: where you stopped, what's next. Send this to the colleague with a quick question.",
+   "data": {
+    "text": "The reply, or the unfinished task?",
+    "accent": [
+     "unfinished"
+    ],
+    "kicker": "Send this to your 'quick question' colleague",
+    "size": 84
+   }
+  }
+ ]
+}
