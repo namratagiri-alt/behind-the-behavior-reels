@@ -1,0 +1,101 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R032",
+ "title": "Why 'I'll save next month' never comes",
+ "series": "The decision you didn't notice making",
+ "cover": {
+  "headline": "Why 'next month' never comes",
+  "accent": [
+   "next month"
+  ],
+  "sub": "This month, or next?"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "money",
+   "say": "Salary's in. Savings? Next month.",
+   "data": {
+    "lines": [
+     "Salary's in.",
+     "Savings? Next month."
+    ],
+    "accent": [
+     "Next month."
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "calendar",
+   "say": "Can't save money? Two forces pull on you. Next month, saving feels easy. This month, spending feels urgent.",
+   "data": {
+    "left": {
+     "label": "Next month",
+     "text": "Saving feels easy"
+    },
+    "right": {
+     "label": "This month",
+     "text": "Spending feels urgent"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "Economists call it present bias. So the plan keeps sliding, one salary day at a time.",
+   "data": {
+    "items": [
+     "Plan to save",
+     "Salary arrives",
+     "Push to next month"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "money",
+   "say": "One plan used that bias. Workers agreed now to save from future raises. Average savings rose from 3.5 to 13.6 percent in 40 months.",
+   "data": {
+    "title": "Average savings rate",
+    "source": "Thaler & Benartzi 2004, JPE",
+    "bars": [
+     {
+      "label": "Before the plan",
+      "value": 0.26,
+      "display": "3.5%"
+     },
+     {
+      "label": "After 40 months",
+      "value": 1.0,
+      "display": "13.6%",
+      "hi": true
+     }
+    ],
+    "footer": "One US employer, retirement plan"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "Try a small automatic transfer on salary day, before you see the money. Send this to the friend who always says next month.",
+   "data": {
+    "text": "This month, or next?",
+    "accent": [
+     "next?"
+    ],
+    "kicker": "Send this to your 'next month' friend",
+    "size": 90
+   }
+  }
+ ]
+}
