@@ -1,0 +1,119 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R086",
+ "title": "Why group brainstorming produces fewer ideas",
+ "series": "What your workplace is teaching you",
+ "cover": {
+  "headline": "Your brainstorm is losing ideas",
+  "accent": [
+   "losing ideas"
+  ],
+  "sub": "Where did they go?"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "meeting",
+   "say": "Your brainstorm is losing ideas.",
+   "data": {
+    "lines": [
+     "Your brainstorm",
+     "is losing ideas."
+    ],
+    "accent": [
+     "losing ideas."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "meeting",
+   "say": "Rahul is talking. You have a good idea, so you hold it and wait your turn.",
+   "data": {
+    "messages": [
+     {
+      "text": "Launch ideas? Let's go round the room",
+      "meta": "Team meeting, 11:00 am"
+     },
+     {
+      "from": "me",
+      "text": "Wait, I had one... what was it?"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "desk",
+   "say": "Workplace psychology calls this production blocking. While you wait, you rehearse, forget, or decide it's not worth saying.",
+   "data": {
+    "items": [
+     "Wait your turn",
+     "Rehearse or forget",
+     "Idea dropped"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "meeting",
+   "say": "In a classic study, four people working alone, then pooling their lists, came up with nearly three times as many unique ideas as groups of four talking together.",
+   "data": {
+    "title": "Unique ideas in 15 minutes",
+    "source": "Diehl & Stroebe 1987, JPSP",
+    "bars": [
+     {
+      "label": "Group of 4, talking",
+      "value": 0.376,
+      "display": "28"
+     },
+     {
+      "label": "4 alone, then pooled",
+      "value": 1.0,
+      "display": "75",
+      "hi": true
+     }
+    ],
+    "footer": "Lab task, counts ideas, not quality"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "Same people, same fifteen minutes. Working alone, nobody has to wait their turn to think out loud.",
+   "data": {
+    "left": {
+     "label": "Talking together",
+     "text": "Wait your turn"
+    },
+    "right": {
+     "label": "Alone, then pooled",
+     "text": "No waiting"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "Try three silent minutes of writing before anyone speaks. So which ideas is your brainstorm losing?",
+   "data": {
+    "text": "Which ideas is your brainstorm losing?",
+    "accent": [
+     "losing?"
+    ],
+    "kicker": "Save this for your next brainstorm",
+    "size": 84
+   }
+  }
+ ]
+}
