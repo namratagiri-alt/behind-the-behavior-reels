@@ -1,0 +1,119 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R090",
+ "title": "Why missing one day doesn't break your habit",
+ "series": "Myth vs psychology",
+ "cover": {
+  "headline": "One missed day. Habit ruined?",
+  "accent": [
+   "Habit ruined?"
+  ],
+  "sub": "The missed day, or the quitting?"
+ },
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "calendar",
+   "say": "One missed day. Habit ruined?",
+   "data": {
+    "lines": [
+     "One missed day.",
+     "Habit ruined?"
+    ],
+    "accent": [
+     "Habit ruined?"
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Twelve evenings of walks after work. Then your cousin's wedding, and you skip one.",
+   "data": {
+    "messages": [
+     {
+      "text": "Sangeet at 7, don't be late!",
+      "meta": "Family group, 5:40 pm"
+     },
+     {
+      "from": "me",
+      "text": "Skipping my walk today"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "night",
+   "say": "Next morning, the streak app says zero. It feels like you're back at the start, so you drop the whole routine.",
+   "data": {
+    "left": {
+     "label": "Streak app",
+     "text": "Day 0"
+    },
+    "right": {
+     "label": "Your habit",
+     "text": "Still building"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "Habit psychology says otherwise. In a study of new daily habits, one missed day barely dented how automatic the habit felt the next day.",
+   "data": {
+    "title": "After one missed day",
+    "source": "Lally et al. 2010, Eur J Soc Psychol",
+    "bars": [
+     {
+      "label": "Day before a miss",
+      "value": 1.0,
+      "display": "Building"
+     },
+     {
+      "label": "Day after a miss",
+      "value": 0.97,
+      "display": "Avg dip 0.29 of 42",
+      "hi": true
+     }
+    ],
+    "footer": "82 adults, self-reported; small study"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "park",
+   "say": "What usually breaks it is the all-or-nothing story: I missed once, so why bother?",
+   "data": {
+    "items": [
+     "Miss one day",
+     "\"Streak's broken\"",
+     "Quit entirely"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Try one rule: never miss twice. So what ruined it, the missed day, or the quitting?",
+   "data": {
+    "text": "The missed day, or the quitting?",
+    "accent": [
+     "quitting?"
+    ],
+    "kicker": "Save this for your next missed day",
+    "size": 84
+   }
+  }
+ ]
+}
