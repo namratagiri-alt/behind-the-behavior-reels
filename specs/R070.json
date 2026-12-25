@@ -1,0 +1,115 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R070",
+ "title": "Why trying not to think about it makes it louder",
+ "series": "Are you aware?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "Lights off. That awkward moment replays.",
+   "data": {
+    "lines": [
+     "Lights off.",
+     "That moment replays."
+    ],
+    "accent": [
+     "replays."
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Why we overthink it: you tell yourself, just don't think about it. Research suggests that can backfire.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "Still thinking about it?"
+     },
+     {
+      "from": "me",
+      "text": "Just don't think about it"
+     },
+     {
+      "from": "them",
+      "text": "How's that going?"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "night",
+   "say": "One part of your mind pushes the thought away. Another keeps checking if it's gone, and every check brings it back.",
+   "data": {
+    "left": {
+     "label": "Pusher",
+     "text": "Push it away"
+    },
+    "right": {
+     "label": "Checker",
+     "text": "Is it gone yet?"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "desk",
+   "say": "In a classic study, people told not to think of a white bear later thought of it more than people allowed to all along.",
+   "data": {
+    "left": {
+     "label": "Told to suppress",
+     "text": "More bear later"
+    },
+    "right": {
+     "label": "Free to think",
+     "text": "Fewer later"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "A review of thirty one studies found that rebound again and again.",
+   "data": {
+    "items": [
+     "Push it away",
+     "Mind keeps checking",
+     "It comes back"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "So give your mind one specific thing to think about instead. Send this to the friend who says, just don't think about it.",
+   "data": {
+    "text": "What replays for you at night?",
+    "accent": [
+     "replays"
+    ],
+    "kicker": "Send to the 'just don't think about it' friend",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why trying not to think about it makes it louder",
+  "accent": [
+   "louder"
+  ],
+  "sub": "Lights off. The moment replays."
+ }
+}
