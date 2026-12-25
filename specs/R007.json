@@ -1,0 +1,36 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R007",
+ "title": "Why expensive feels better",
+ "series": "The psychology of buying",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "shelf",
+   "say": "Same wine, pricier, tasted better.",
+   "data": {"lines": ["Same wine.", "Higher price.", "Tasted better."], "accent": ["better."], "size": 100}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Consumer psychology calls this a price quality inference. A higher price quietly says, this must be good.",
+   "data": {"messages": [
+     {"from": "them", "text": "₹499 or ₹1,499 earphones?"},
+     {"from": "me", "text": "Take the costly one"},
+     {"from": "me", "text": "Cheap ones never last"}]}},
+  {"role": "setup", "type": "split", "illustration": "shelf",
+   "say": "Then that expectation can shape the experience itself. You notice what fits it, and miss what doesn't.",
+   "data": {"left": {"label": "Price tag", "text": "This must be good"}, "right": {"label": "Experience", "text": "It feels better"}}},
+  {"role": "proof", "type": "bars", "illustration": "kitchen",
+   "say": "In one study, people tasted the same wine labeled ten dollars and ninety dollars. They rated it more pleasant at ninety.",
+   "data": {"title": "Same wine, rated", "source": "Plassmann et al. 2008, PNAS",
+     "bars": [{"label": "$10 label", "value": 0.55, "display": "Less pleasant"},
+              {"label": "$90 label", "value": 1.0, "display": "More pleasant", "hi": true}],
+     "footer": "20 adults; direction only"}},
+  {"role": "proof", "type": "chain", "illustration": "desk",
+   "say": "In another, people who got an energy drink at a discount solved fewer puzzles.",
+   "data": {"items": ["Discount price", "Lower expectations", "Fewer puzzles solved"]}},
+  {"role": "takeaway", "type": "question", "illustration": "money",
+   "say": "Next sale, hide the price and compare first. Send this to the friend who always buys the premium one.",
+   "data": {"text": "Was it better, or just pricier?", "accent": ["pricier?"], "kicker": "Send to your 'always buy premium' friend", "size": 84}}
+ ],
+ "cover": {"headline": "Why expensive feels better", "accent": ["better"], "sub": "Same wine. Higher price. Tasted better."}
+}
