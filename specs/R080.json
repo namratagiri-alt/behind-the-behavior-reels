@@ -1,0 +1,115 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R080",
+ "title": "Why pairing a chore with a treat works",
+ "series": "One small shift",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "kitchen",
+   "say": "Lock your favorite show behind the laundry.",
+   "data": {
+    "lines": [
+     "Lock your show",
+     "behind the laundry."
+    ],
+    "accent": [
+     "laundry."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "night",
+   "say": "Why we procrastinate on chores: the effort is now, the payoff is later. And we tend to weigh now more.",
+   "data": {
+    "left": {
+     "label": "The chore",
+     "text": "Cost now"
+    },
+    "right": {
+     "label": "The payoff",
+     "text": "Later"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "Temptation bundling flips that. A treat you only get during the chore pays the cost up front.",
+   "data": {
+    "items": [
+     "Treat only during chore",
+     "Chore feels rewarding now",
+     "You start sooner"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "park",
+   "say": "In one study, people whose audiobooks stayed locked at the gym went fifty-one percent more often at first.",
+   "data": {
+    "title": "Gym visits at first",
+    "source": "Milkman, Minson & Volpp 2014",
+    "bars": [
+     {
+      "label": "No bundle",
+      "value": 0.5,
+      "display": "baseline"
+     },
+     {
+      "label": "Audiobook gym-only",
+      "value": 0.76,
+      "display": "+51%",
+      "hi": true
+     }
+    ],
+    "footer": "University gym, 226 people"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "calendar",
+   "say": "That boost faded over weeks. A study of nearly seven thousand people found a smaller one that held for months.",
+   "data": {
+    "items": [
+     "Big boost, then faded",
+     "Big study: smaller",
+     "Still there months later"
+    ],
+    "footer": "Kirgios et al. 2020"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Pick one show that plays only during one chore. So what will your laundry unlock?",
+   "data": {
+    "text": "What will your laundry unlock?",
+    "accent": [
+     "unlock?"
+    ],
+    "kicker": "Save this for your next laundry pile",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Lock your show behind the laundry",
+  "accent": [
+   "laundry"
+  ],
+  "sub": "The habit trick hiding in your playlist."
+ }
+}
