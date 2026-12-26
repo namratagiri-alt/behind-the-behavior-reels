@@ -1,0 +1,123 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.06,
+ "gap": 0.2,
+ "id": "R029",
+ "title": "Why money fights are rarely about money",
+ "series": "Inside the money conversation",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "shelf",
+   "say": "One small purchase. A two-day fight.",
+   "data": {
+    "lines": [
+     "One small purchase.",
+     "Two-day fight."
+    ],
+    "accent": [
+     "fight."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Why do couples fight about money so hard? Often, it's not the amount.",
+   "data": {
+    "messages": [
+     {
+      "from": "them",
+      "text": "₹2,000 on that??"
+     },
+     {
+      "from": "me",
+      "text": "It's my money too"
+     },
+     {
+      "from": "them",
+      "text": "That's not the point"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "money",
+   "say": "One explanation: money carries meaning. For one partner, safety. For the other, freedom.",
+   "data": {
+    "left": {
+     "label": "Safety",
+     "text": "What if we need it?"
+    },
+    "right": {
+     "label": "Freedom",
+     "text": "Can't I decide?"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "kitchen",
+   "say": "In a diary study of a hundred couples, money wasn't the top fight. But money fights kept coming back, unresolved.",
+   "data": {
+    "title": "Fights logged at home",
+    "source": "Papp et al. 2009, Family Relations",
+    "bars": [
+     {
+      "label": "About kids",
+      "value": 1.0,
+      "display": "39%"
+     },
+     {
+      "label": "About money",
+      "value": 0.5,
+      "display": "19%, but recurred",
+      "hi": true
+     }
+    ],
+    "footer": "Wives' diaries, 100 couples"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "night",
+   "say": "One reading: the amount changes, but the values underneath never get said out loud. Same fight, new receipt.",
+   "data": {
+    "items": [
+     "New purchase",
+     "Values unspoken",
+     "Same fight again"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Next time, skip the price. Ask what this money means to them. So, was it ever about the money?",
+   "data": {
+    "text": "Was it ever about the money?",
+    "accent": [
+     "money?"
+    ],
+    "kicker": "Save this for your next money talk",
+    "size": 84
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why money fights aren't about money",
+  "accent": [
+   "money"
+  ],
+  "sub": "One small purchase. A two-day fight."
+ }
+}
