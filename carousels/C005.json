@@ -1,0 +1,61 @@
+{
+ "id": "C005",
+ "title": "People pleasing: 6 reasons saying no feels so hard",
+ "series": "Your brain is not broken",
+ "cover": {
+  "headline": "People pleasing: why saying no feels so hard",
+  "accent": ["no"],
+  "sub": "6 hidden pressures research has measured, and what helps",
+  "illustration": "night"
+ },
+ "items": [
+  {
+   "title": "A no lands softer than you fear",
+   "body": "Across five experiments, people who turned down an invitation expected the host to be angrier and less likely to invite them again than hosts really were.",
+   "try": "Decline one unwanted invite kindly, then notice how it actually goes.",
+   "source": "Givi & Kirk, 2023, J Personality and Social Psychology",
+   "illustration": "phone"
+  },
+  {
+   "title": "Future you is not less busy",
+   "body": "People expect to have more free time next month than today, so requests for later feel easier to accept.",
+   "try": "Ask yourself: would I say yes if this were next week?",
+   "source": "Zauberman & Lynch, 2005, J Experimental Psychology: General",
+   "illustration": "calendar"
+  },
+  {
+   "title": "Face to face, no gets harder",
+   "body": "Strangers asked in person to fill in a survey agreed far more often than strangers asked by email.",
+   "try": "For a big ask, say: let me check and get back to you.",
+   "source": "Roghanizad & Bohns, 2017, J Experimental Social Psychology",
+   "illustration": "commute"
+  },
+  {
+   "title": "The awkwardness does the asking",
+   "body": "In studies with over 14,000 strangers, people asking for help underestimated how often others said yes. They missed how awkward refusing feels.",
+   "try": "When you ask, make no easy: it's completely fine if not.",
+   "source": "Bohns, 2016, Current Directions in Psychological Science",
+   "illustration": "desk"
+  },
+  {
+   "title": "A small gift creates a pull",
+   "body": "People given a free soft drink by a stranger later bought more of his raffle tickets, whether they liked him or not.",
+   "try": "Remember: you can be grateful without owing a yes.",
+   "source": "Regan, 1971, J Experimental Social Psychology",
+   "illustration": "kitchen"
+  },
+  {
+   "title": "One ally makes no easier",
+   "body": "In classic line-judging studies, many people went along with a group's wrong answer. When one other person broke ranks, going along dropped sharply.",
+   "try": "Before a group decision, find one person who sees it your way.",
+   "source": "Asch, 1956, Psychological Monographs",
+   "illustration": "meeting"
+  }
+ ],
+ "closing": {
+  "action": "Send this to the friend who says yes to everything, then regrets it.",
+  "accent": ["yes"],
+  "kicker": "Save this for the next time yes slips out",
+  "illustration": "park"
+ }
+}
