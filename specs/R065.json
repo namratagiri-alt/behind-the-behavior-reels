@@ -1,0 +1,120 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "gap": 0.2,
+ "id": "R065",
+ "title": "Why a thank-you changes how people work",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "You stayed late. No one said thanks.",
+   "data": {
+    "lines": [
+     "You stayed late.",
+     "No one said thanks."
+    ],
+    "accent": [
+     "thanks."
+    ],
+    "size": 96
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You fixed the slides at eight. Seen. No reply. Next time they ask, you help a little less.",
+   "data": {
+    "messages": [
+     {
+      "text": "Can you fix the slides tonight?",
+      "meta": "Team lead, 7:40 pm"
+     },
+     {
+      "from": "me",
+      "text": "Done. Sent!",
+      "meta": "Seen 8:02 pm"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "meeting",
+   "say": "Workplace psychology suggests thanks is a signal: your effort was valued.",
+   "data": {
+    "left": {
+     "label": "Silence",
+     "text": "Did it matter?"
+    },
+    "right": {
+     "label": "Thanks",
+     "text": "My help counted"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "phone",
+   "say": "In one field study, fundraisers thanked by their director made about fifty percent more calls the next week. The others barely changed.",
+   "data": {
+    "title": "Calls the next week",
+    "source": "Grant & Gino 2010, field study",
+    "bars": [
+     {
+      "label": "No thanks",
+      "value": 0.34,
+      "display": "+4%"
+     },
+     {
+      "label": "Thanked",
+      "value": 0.82,
+      "display": "about +50%",
+      "hi": true
+     }
+    ],
+    "footer": "41 university fundraisers"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "meeting",
+   "say": "Yet we hold back. We underestimate how good thanks feels, and overestimate the awkwardness.",
+   "data": {
+    "items": [
+     "Lift: underrated",
+     "Awkward: overrated"
+    ],
+    "footer": "Kumar & Epley 2018"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "Thank one person today, for one specific thing. Send this to the colleague who stayed late for you.",
+   "data": {
+    "text": "Who stayed late for you?",
+    "accent": [
+     "you?"
+    ],
+    "kicker": "Send this to the colleague who covered for you",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "You stayed late. No one said thanks.",
+  "accent": [
+   "thanks."
+  ],
+  "sub": "What a thank-you really signals at work"
+ }
+}
