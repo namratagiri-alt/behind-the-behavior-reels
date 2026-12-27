@@ -1,0 +1,120 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R111",
+ "title": "Why conversations end when neither person wants them to",
+ "series": "Have you wondered?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "night",
+   "say": "You both wanted to leave. Neither did.",
+   "data": {
+    "lines": [
+     "You both wanted",
+     "to leave.",
+     "Neither did."
+    ],
+    "accent": [
+     "Neither"
+    ],
+    "size": 92
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "Ten forty at night. You both say good night. Then, one more thing. Again.",
+   "data": {
+    "messages": [
+     {
+      "text": "Okay, good night!",
+      "meta": "Cousin, 10:40 pm"
+     },
+     {
+      "from": "me",
+      "text": "Good night! Oh, one more thing...",
+      "meta": "10:41 pm"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "phone",
+   "say": "We misjudge people here. You think they want more. They think you do.",
+   "data": {
+    "left": {
+     "label": "You think",
+     "text": "They want more"
+    },
+    "right": {
+     "label": "They think",
+     "text": "You want more"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "stack",
+   "illustration": "meeting",
+   "say": "Two forces keep it going. You can't read their wish, and ending first feels rude.",
+   "data": {
+    "items": [
+     "Can't read their wish",
+     "Ending first feels rude"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "phone",
+   "say": "In one study of over nine hundred conversations, almost half ran past when both people wanted out. Only about two percent ended when both people wanted to.",
+   "data": {
+    "title": "Conversations that...",
+    "source": "Mastroianni et al. 2021, PNAS",
+    "bars": [
+     {
+      "label": "Ran too long for both",
+      "value": 0.82,
+      "display": "about 46%",
+      "hi": true
+     },
+     {
+      "label": "Ended when both wanted",
+      "value": 0.08,
+      "display": "about 2%"
+     }
+    ],
+    "footer": "Surveys and lab chats"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "night",
+   "say": "So say it kindly: I have to head out, this was lovely. They may be relieved too. Who will leave first?",
+   "data": {
+    "text": "Who will leave first?",
+    "accent": [
+     "first?"
+    ],
+    "kicker": "Save this for the next call that won't end",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "You both wanted to leave. Neither did.",
+  "accent": [
+   "Neither"
+  ],
+  "sub": "Why conversations end at the wrong time"
+ }
+}
