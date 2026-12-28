@@ -1,0 +1,66 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R114",
+ "title": "Why venting can keep you angry longer",
+ "series": "Myth vs psychology",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "You vented for an hour. Still angry?",
+   "data": {"lines": ["You vented", "for an hour.", "Still angry?"], "accent": ["Still", "angry?"], "size": 92}
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "A rough meeting. You rant in the team chat. Every message replays it.",
+   "data": {"messages": [
+     {"from": "me", "text": "That meeting was a joke.", "meta": "Team chat, 6:10 pm"},
+     {"text": "What did he say this time?", "meta": "6:11 pm"},
+     {"from": "me", "text": "Let me tell you everything...", "meta": "6:12 pm"}
+   ]}
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "night",
+   "say": "Letting it out sounds like draining it. But replaying the anger keeps your body revved up.",
+   "data": {"items": ["Replay it", "Body stays revved", "Anger stays"]}
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In one study, angry students who hit a punching bag while thinking of their critic felt angrier than those who just sat quietly.",
+   "data": {
+    "title": "Anger after two minutes",
+    "source": "Bushman 2002, PSPB",
+    "bars": [
+     {"label": "Hit bag, thinking of them", "value": 0.86, "display": "29.8", "hi": true},
+     {"label": "Sat quietly", "value": 0.76, "display": "26.3"}
+    ],
+    "footer": "Mean anger score, 600 students"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "commute",
+   "say": "A review of one hundred fifty four studies agrees. Calming activities lowered anger. Revving ones, like jogging, often did not.",
+   "data": {"left": {"label": "Calms it", "text": "Slow breaths, timeout"}, "right": {"label": "Revs it", "text": "Jogging, hitting"}}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "desk",
+   "say": "So before you type, take ten slow breaths. Then ask: are you venting, or replaying?",
+   "data": {"text": "Venting, or replaying?", "accent": ["replaying?"], "kicker": "Save this for your next bad meeting", "size": 90}
+  }
+ ],
+ "cover": {"headline": "You vented for an hour. Still angry?", "accent": ["Still", "angry?"], "sub": "Why venting can keep anger burning"}
+}
