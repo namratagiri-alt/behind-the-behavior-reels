@@ -1,0 +1,123 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R110",
+ "title": "Why you trust the product with more reviews",
+ "series": "The psychology of buying",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "Both 2.9 stars. Which one?",
+   "data": {
+    "lines": [
+     "Both 2.9 stars.",
+     "Which one?"
+    ],
+    "accent": [
+     "Which",
+     "one?"
+    ],
+    "size": 100
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "shelf",
+   "say": "Festival sale. Two pressure cookers. Twelve reviews, or nine hundred?",
+   "data": {
+    "left": {
+     "label": "Cooker A",
+     "text": "2.9 stars, 12 reviews"
+    },
+    "right": {
+     "label": "Cooker B",
+     "text": "2.9 stars, 900 reviews"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "phone",
+   "say": "Most of us grab the nine hundred. Consumer psychology calls it popularity bias. A big count feels like proof.",
+   "data": {
+    "items": [
+     "900 reviews",
+     "Must be popular",
+     "Must be good"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "shelf",
+   "say": "In a 2017 study, people chose the more reviewed phone case, even when both were rated low.",
+   "data": {
+    "items": [
+     "Same low rating",
+     "More reviews still won"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "money",
+   "say": "Yet nine hundred votes for 2.9 means reliably poor. Twelve could swing either way.",
+   "data": {
+    "left": {
+     "label": "12 reviews",
+     "text": "Could be better"
+    },
+    "right": {
+     "label": "900 reviews",
+     "text": "Reliably 2.9"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "headline",
+   "say": "And across 350,000 Amazon products, more reviews did not mean higher ratings.",
+   "data": {
+    "lines": [
+     "350,000 products.",
+     "More reviews,",
+     "not higher ratings."
+    ],
+    "accent": [
+     "350,000"
+    ],
+    "size": 84
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "shelf",
+   "say": "Next sale, check the rating first, then the count. Both 2.9. Which do you buy now?",
+   "data": {
+    "text": "Which do you buy now?",
+    "accent": [
+     "now?"
+    ],
+    "kicker": "Send this to the friend who only buys bestsellers",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Both 2.9 stars. Which one?",
+  "accent": [
+   "Which",
+   "one?"
+  ],
+  "sub": "Why more reviews feel like better quality"
+ }
+}
