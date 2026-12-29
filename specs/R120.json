@@ -1,0 +1,61 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R120",
+ "title": "Why a weird object by the door beats a reminder app",
+ "series": "One small shift",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "phone",
+   "say": "You set the reminder. Still forgot.",
+   "data": {"lines": ["Reminder set.", "Still forgot."], "accent": ["forgot."], "size": 116}
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "It buzzed at nine. You swiped it away, meaning to do it later. Later never came.",
+   "data": {"messages": [
+     {"text": "Pay electricity bill", "meta": "Reminder, 9:00"},
+     {"text": "Later", "from": "me"},
+     {"text": "Bill overdue", "meta": "Two days later"}
+   ]}
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "kitchen",
+   "say": "Habit psychology suggests a different cue. Something odd, placed exactly where you'll be when it's time to act.",
+   "data": {"items": ["Odd object", "Right place", "Act now"]}
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "commute",
+   "say": "The bill on your car keys. The tiffin lid on your shoes.",
+   "data": {"left": {"label": "Bill", "text": "On the car keys"}, "right": {"label": "Tiffin lid", "text": "On your shoes"}}
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In one study, an elephant figure at the counter helped seventy four percent follow through on a plan, versus forty two percent without it.",
+   "data": {"title": "Followed through on a plan", "source": "Rogers & Milkman 2016, Psych Science",
+     "bars": [{"label": "Odd cue at the counter", "value": 0.74, "display": "74%", "hi": true},
+              {"label": "No cue", "value": 0.42, "display": "42%"}],
+     "footer": "77 people, one lab study"}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "kitchen",
+   "say": "Pick one task tonight and park something odd where you'll see it. So, what do you always forget?",
+   "data": {"text": "What do you always forget?", "accent": ["forget?"], "kicker": "Save this for tomorrow morning", "size": 90}
+  }
+ ],
+ "cover": {"headline": "Reminder set. Still forgot.", "accent": ["forgot."], "sub": "The odd fix that works better"}
+}
