@@ -1,0 +1,113 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R060",
+ "title": "Why you stay in a job you've outgrown",
+ "series": "What Your Workplace Is Teaching You",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "desk",
+   "say": "I'll leave after this project. Again.",
+   "data": {
+    "lines": [
+     "After this",
+     "project..."
+    ],
+    "accent": [
+     "project..."
+    ],
+    "size": 116
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "You said it in March. Then in August. Workplace psychology points to two forces here.",
+   "data": {
+    "messages": [
+     {
+      "text": "Leaving after this launch",
+      "from": "me",
+      "meta": "March"
+     },
+     {
+      "text": "After this project. For sure.",
+      "from": "me",
+      "meta": "August"
+     },
+     {
+      "text": "Same project?",
+      "meta": "Friend"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "desk",
+   "say": "First, status quo bias. Staying takes no decision, so it can feel safer than any change.",
+   "data": {
+    "left": {
+     "label": "Stay",
+     "text": "No decision needed"
+    },
+    "right": {
+     "label": "Leave",
+     "text": "A hundred decisions"
+    }
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chain",
+   "illustration": "meeting",
+   "say": "Second, job embeddedness. The friends at work, a short commute, everything you'd give up.",
+   "data": {
+    "items": [
+     "Links",
+     "Fit",
+     "Sacrifice"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "stack",
+   "illustration": "commute",
+   "say": "In a 2001 study of grocery and hospital staff, that web predicted who stayed, even beyond how satisfied they were.",
+   "data": {
+    "items": [
+     "Satisfied? Not always",
+     "Embedded? Stayed"
+    ]
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Staying can be right. Just choose it. If you applied today, would you pick this job?",
+   "data": {
+    "text": "Would you apply today?",
+    "accent": [
+     "today?"
+    ],
+    "kicker": "Save this for your next \"after this project\"",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "After this project...",
+  "accent": [
+   "project..."
+  ],
+  "sub": "Why leaving keeps moving to later"
+ }
+}
