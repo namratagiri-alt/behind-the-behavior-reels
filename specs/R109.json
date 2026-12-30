@@ -1,0 +1,103 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R109",
+ "title": "Why the same 200-rupee saving feels different",
+ "series": "The psychology of buying",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "money",
+   "say": "Same 200 rupees, different choice.",
+   "data": {
+    "lines": [
+     "Same 200 rupees.",
+     "Different choice."
+    ],
+    "accent": [
+     "choice."
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "commute",
+   "say": "Earphones, 200 off at a shop twenty minutes away? You go. A phone, same 200 off? You stay.",
+   "data": {
+    "left": {
+     "label": "Rs 500 earphones",
+     "text": "Rs 200 off, 20 min away"
+    },
+    "right": {
+     "label": "Rs 50,000 phone",
+     "text": "Same Rs 200 off"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "axis",
+   "illustration": "shelf",
+   "say": "The psychology of money calls it relative thinking. Two hundred feels big next to 500, tiny next to 50,000.",
+   "data": {
+    "ref": "40%",
+    "ref_frac": 0.4,
+    "ref_label": "Off the earphones",
+    "point": "0.4%",
+    "point_frac": 0.08,
+    "point_label": "Off the phone",
+    "gap_label": "same Rs 200"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In a replication with over seven thousand people, forty nine percent would travel to save on a cheap item, versus thirty two percent on a costly one.",
+   "data": {
+    "title": "Would make the trip",
+    "source": "Klein et al. 2018, Many Labs 2",
+    "bars": [
+     {
+      "label": "Saving on the cheap item",
+      "value": 0.49,
+      "display": "49%",
+      "hi": true
+     },
+     {
+      "label": "Saving on the costly item",
+      "value": 0.32,
+      "display": "32%"
+     }
+    ],
+    "footer": "7,228 people, hypothetical choices"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "Judge it in time instead: is twenty minutes worth 200 rupees to you? So, would you make the trip?",
+   "data": {
+    "text": "Would you make the trip?",
+    "accent": [
+     "trip?"
+    ],
+    "kicker": "Save this for your next big purchase",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Same 200 rupees. Different choice.",
+  "accent": [
+   "choice."
+  ],
+  "sub": "Why a saving shrinks next to a big price"
+ }
+}
