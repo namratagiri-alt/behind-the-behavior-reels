@@ -1,0 +1,34 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R024",
+ "title": "Why a raise stops feeling like a raise",
+ "series": "Why we do that",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "money",
+   "say": "Your raise felt huge. Then, nothing.",
+   "data": {"lines": ["Big raise.", "Month six?"], "accent": ["six?"], "size": 120}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "After the hike, you check your account twice. By month six, it's just salary day.",
+   "data": {"messages": [
+     {"text": "Hike credited!! Checked twice", "meta": "Month 1"},
+     {"text": "Salary credited.", "from": "me", "meta": "Month 6, same salary"}]}},
+  {"role": "setup", "type": "chain", "illustration": "calendar",
+   "say": "The psychology of money has a name for this: hedonic adaptation. Spending rises, the new pay feels normal, and the lift fades.",
+   "data": {"items": ["Raise lands", "Spending rises", "New pay feels normal", "The lift fades"]}},
+  {"role": "proof", "type": "split", "illustration": "desk",
+   "say": "A German study of thousands of people found the happiness lift from more income shrank within four years. Gains in status didn't clearly fade.",
+   "data": {"left": {"label": "Income rise", "text": "Lift shrank within 4 years"},
+            "right": {"label": "Status rise", "text": "No clear fade"}}},
+  {"role": "proof", "type": "headline", "illustration": "money",
+   "say": "Money still matters. On average, well-being rises with income. It's the wow that fades.",
+   "data": {"lines": ["Money still matters.", "The wow fades."], "accent": ["wow"], "size": 96}},
+  {"role": "takeaway", "type": "question", "illustration": "money",
+   "say": "Write down what the raise changed, and reread it in six months. Where did your last raise go?",
+   "data": {"text": "Where did your last raise go?", "accent": ["raise"],
+            "kicker": "Save this for your next appraisal", "size": 86}}
+ ],
+ "cover": {"headline": "Why a raise stops feeling like a raise", "accent": ["raise"], "sub": "The psychology of money"}
+}
