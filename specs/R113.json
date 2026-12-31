@@ -1,0 +1,121 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R113",
+ "title": "Why the trip home always feels shorter",
+ "series": "Do you know why?",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "Why does the ride home feel shorter?",
+   "data": {
+    "lines": [
+     "Same road.",
+     "Shorter home?"
+    ],
+    "accent": [
+     "Shorter"
+    ],
+    "size": 120
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "commute",
+   "say": "Festival visit. The auto ride to your aunt's drags. Same road back, and you're home already.",
+   "data": {
+    "messages": [
+     {
+      "text": "Are we there yet?",
+      "meta": "Going: 40 min"
+     },
+     {
+      "text": "Wait, we're home already?",
+      "from": "me",
+      "meta": "Coming back: same 40 min"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "night",
+   "say": "Research suggests it's not familiarity. Going, we're too optimistic, so it drags. Coming back, we expect long, and it beats that.",
+   "data": {
+    "items": [
+     "Too optimistic",
+     "Trip drags",
+     "Expect a long return",
+     "Return beats it"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "commute",
+   "say": "In bus, bike and video studies, the trip back felt up to 22 percent shorter. Even on a different route.",
+   "data": {
+    "title": "How long it felt",
+    "source": "van de Ven et al. 2011, Psychon Bull Rev",
+    "bars": [
+     {
+      "label": "Trip out",
+      "value": 1.0,
+      "display": "Longer"
+     },
+     {
+      "label": "Trip back",
+      "value": 0.78,
+      "display": "Up to 22% shorter",
+      "hi": true
+     }
+    ],
+    "footer": "Small studies; self-reported time"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "phone",
+   "say": "The twist: when people were warned the first trip would feel long, the effect disappeared.",
+   "data": {
+    "left": {
+     "label": "No warning",
+     "text": "Return feels shorter"
+    },
+    "right": {
+     "label": "Warned: it's long",
+     "text": "Effect disappears"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "commute",
+   "say": "So before a long trip, expect it to be long. Which ride feels longest to you?",
+   "data": {
+    "text": "Which ride feels longest to you?",
+    "accent": [
+     "longest"
+    ],
+    "kicker": "Save this for your next long trip",
+    "size": 86
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Why the ride home feels shorter",
+  "accent": [
+   "shorter"
+  ],
+  "sub": "It's not the familiar road"
+ }
+}
