@@ -1,0 +1,108 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R050",
+ "title": "Why we judge others but excuse ourselves",
+ "series": "Why we do that",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "commute",
+   "say": "He cut you off. What a jerk.",
+   "data": {
+    "lines": [
+     "He cut you off.",
+     "What a jerk."
+    ],
+    "accent": [
+     "jerk."
+    ],
+    "size": 108
+   }
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "commute",
+   "say": "Ten minutes later, you cut someone off. But you had a reason. You were running late.",
+   "data": {
+    "left": {
+     "label": "Him",
+     "text": "Careless driver"
+    },
+    "right": {
+     "label": "You",
+     "text": "Running late"
+    }
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "commute",
+   "say": "This is one way we misjudge people. We see their action, not the pressure behind it, so we blame their character.",
+   "data": {
+    "items": [
+     "We see the act",
+     "We miss the pressure",
+     "We blame character"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "chat",
+   "illustration": "phone",
+   "say": "The family WhatsApp group too. Your cousin replies late? Rude. You reply late? Network issue.",
+   "data": {
+    "messages": [
+     {
+      "text": "Seen two days ago. So rude.",
+      "meta": "About your cousin"
+     },
+     {
+      "text": "Sorry, network issue!",
+      "from": "me",
+      "meta": "Your late reply"
+     }
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "compare",
+   "illustration": "desk",
+   "say": "A review of two hundred sixty-six studies found we tend to credit our wins to ourselves, and our slips to circumstances.",
+   "data": {
+    "label": "Your own slip? Blame the...",
+    "old": "Person",
+    "new": "Situation",
+    "badge": "Mezulis et al. 2004, 266 studies"
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "commute",
+   "say": "Next time, picture one pressure they might be under. So, was he really a jerk?",
+   "data": {
+    "text": "Was he really a jerk?",
+    "accent": [
+     "jerk?"
+    ],
+    "kicker": "Send this to the friend who honks at everyone",
+    "size": 90
+   }
+  }
+ ],
+ "cover": {
+  "headline": "He cut you off. What a jerk.",
+  "accent": [
+   "jerk."
+  ],
+  "sub": "Why we judge others but excuse ourselves"
+ }
+}
