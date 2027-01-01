@@ -1,0 +1,35 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R116",
+ "title": "Why people say yes more often than you expect",
+ "series": "What your workplace is teaching you",
+ "scenes": [
+  {"role": "hook", "type": "headline", "illustration": "desk",
+   "say": "You needed help. You didn't ask.",
+   "data": {"lines": ["You needed help.", "You didn't ask."], "accent": ["didn't"], "size": 108}},
+  {"role": "setup", "type": "chat", "illustration": "phone",
+   "say": "Asking for help at work felt risky. So you fixed the client deck alone, at midnight.",
+   "data": {"messages": [
+     {"text": "Can you review my deck?", "meta": "Typed, then deleted"},
+     {"text": "I'll manage", "from": "me", "meta": "11:48 pm"}]}},
+  {"role": "setup", "type": "chain", "illustration": "meeting",
+   "say": "One explanation: you picture the no. You forget how awkward it feels for them to refuse.",
+   "data": {"items": ["You picture a no", "You miss their side", "Refusing feels awkward"]}},
+  {"role": "proof", "type": "bars", "illustration": "desk",
+   "say": "In Stanford studies, people asking strangers for small favors expected to need about fifty percent more asks than it took.",
+   "data": {"title": "Asks needed to get a yes", "source": "Flynn & Lake 2008, JPSP",
+     "bars": [{"label": "Expected", "value": 0.9, "display": "1.5x"},
+              {"label": "Actual", "value": 0.6, "display": "1x", "hi": true}],
+     "footer": "Strangers asked for small favors"}},
+  {"role": "proof", "type": "split", "illustration": "meeting",
+   "say": "Charity fundraisers showed the same gap. They braced for refusals and got more yeses.",
+   "data": {"left": {"label": "Braced for", "text": "Refusals"}, "right": {"label": "Got", "text": "More yeses"}}},
+  {"role": "takeaway", "type": "question", "illustration": "desk",
+   "say": "This week, ask one person for one specific thing. So, who did you not ask?",
+   "data": {"text": "Who did you not ask?", "accent": ["ask?"], "kicker": "Send this to the teammate who never asks", "size": 90}}
+ ],
+ "cover": {"headline": "You needed help. You didn't ask.", "accent": ["didn't"], "sub": "Why people say yes more than you think"}
+}
