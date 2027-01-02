@@ -1,0 +1,124 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R033",
+ "title": "Why a habit takes longer than 21 days",
+ "series": "Myth vs psychology",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "calendar",
+   "say": "Three weeks in. Still feels hard?",
+   "data": {
+    "lines": [
+     "Day 22.",
+     "Still hard."
+    ],
+    "accent": [
+     "hard."
+    ],
+    "size": 120
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chat",
+   "illustration": "money",
+   "say": "You've tracked every rupee since salary day. Three weeks later, it still takes effort. So you think you failed.",
+   "data": {
+    "messages": [
+     {
+      "text": "Track every expense",
+      "meta": "Day 1, salary day"
+     },
+     {
+      "text": "Still takes effort...",
+      "from": "me",
+      "meta": "Day 21"
+     },
+     {
+      "text": "Maybe I'm just bad at this",
+      "from": "me"
+     }
+    ]
+   }
+  },
+  {
+   "role": "setup",
+   "type": "chain",
+   "illustration": "calendar",
+   "say": "So how long does it take to form a habit? Research suggests it gets easier with each repeat, then levels off.",
+   "data": {
+    "items": [
+     "Repeat daily",
+     "Gets easier",
+     "Levels off"
+    ]
+   }
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "In one study, the median was sixty-six days. And the range ran from eighteen to two hundred fifty-four.",
+   "data": {
+    "title": "Days to feel automatic",
+    "source": "Lally et al. 2010, Eur J Soc Psych",
+    "bars": [
+     {
+      "label": "Popular claim",
+      "value": 0.32,
+      "display": "21 days"
+     },
+     {
+      "label": "Study median",
+      "value": 1.0,
+      "display": "66 days",
+      "hi": true
+     }
+    ],
+    "footer": "Range 18 to 254 days, one study"
+   }
+  },
+  {
+   "role": "proof",
+   "type": "split",
+   "illustration": "kitchen",
+   "say": "Missing one day didn't really set people back. And a 2024 review found about two months, often longer.",
+   "data": {
+    "left": {
+     "label": "Missed a day",
+     "text": "Barely mattered"
+    },
+    "right": {
+     "label": "2024 review",
+     "text": "About 2 months, often more"
+    }
+   }
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "calendar",
+   "say": "Day twenty-two is not failure. Keep the same cue, same time. So, what habit are you on day twenty-two of?",
+   "data": {
+    "text": "What's your day 22 habit?",
+    "accent": [
+     "day 22"
+    ],
+    "kicker": "Save this for day 22",
+    "size": 88
+   }
+  }
+ ],
+ "cover": {
+  "headline": "Day 22. Still hard?",
+  "accent": [
+   "hard?"
+  ],
+  "sub": "How long a habit really takes"
+ }
+}
