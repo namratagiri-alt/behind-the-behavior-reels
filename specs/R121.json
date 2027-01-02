@@ -1,0 +1,47 @@
+{
+ "brand": "Behind the Behavior",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "gap": 0.2,
+ "id": "R121",
+ "title": "Why Rs 4,85,000 sounds more serious than Rs 5,00,000",
+ "series": "Two forces, one decision",
+ "scenes": [
+  {
+   "role": "hook",
+   "type": "headline",
+   "illustration": "money",
+   "say": "Selling your car? Don't say five lakh.",
+   "data": {"lines": ["5 lakh", "or 4,85,000?"], "accent": ["4,85,000?"], "size": 112}
+  },
+  {
+   "role": "setup",
+   "type": "split",
+   "illustration": "commute",
+   "say": "A round price sounds like a guess. A precise one sounds like you checked the market.",
+   "data": {"left": {"label": "Rs 5,00,000", "text": "Sounds like a guess"}, "right": {"label": "Rs 4,85,000", "text": "Sounds researched"}}
+  },
+  {
+   "role": "setup",
+   "type": "axis",
+   "illustration": "phone",
+   "say": "Negotiation psychology research suggests people adjust less from a precise first number, so the buyer's counter may stay closer.",
+   "data": {"ref": "4.85L", "ref_frac": 0.72, "ref_label": "Your precise price", "point": "4.6L", "point_frac": 0.5, "point_label": "Their counter stays near", "gap_label": "smaller adjustment"}
+  },
+  {
+   "role": "proof",
+   "type": "bars",
+   "illustration": "desk",
+   "say": "But there's a second force. In one study, eighty-two percent of MBA students chose to negotiate with the round-price seller. Too precise can feel fixed.",
+   "data": {"title": "Who they picked", "source": "Lee et al. 2018, OBHDP", "bars": [{"label": "Round price: $22,000", "value": 0.816, "display": "82%", "hi": true}, {"label": "Precise price: $21,947", "value": 0.184, "display": "18%"}], "footer": "201 MBA students, one study"}
+  },
+  {
+   "role": "takeaway",
+   "type": "question",
+   "illustration": "money",
+   "say": "So quote a number you can explain, and say you're open to offers. Five lakh, or four eighty-five?",
+   "data": {"text": "5 lakh or 4,85,000?", "accent": ["4,85,000?"], "kicker": "Send to the friend selling their car", "size": 86}
+  }
+ ],
+ "cover": {"headline": "5 lakh or 4,85,000?", "accent": ["4,85,000?"], "sub": "Why a precise price sounds more serious"}
+}
