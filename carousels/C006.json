@@ -1,0 +1,61 @@
+{
+ "id": "C006",
+ "title": "Psychology of decision making: 6 ways to make a better call",
+ "series": "Save this checklist",
+ "cover": {
+  "headline": "6 ways to make a better decision",
+  "accent": ["better"],
+  "sub": "The psychology of decision making: simple checks research has tested",
+  "illustration": "calendar"
+ },
+ "items": [
+  {
+   "title": "Pretend it already failed",
+   "body": "People who imagined an outcome had already happened came up with more ways it could happen than people who imagined it only might.",
+   "try": "Before you commit, finish this line: a year later, it failed because...",
+   "source": "Mitchell, Russo & Pennington, 1989, J Behavioral Decision Making",
+   "illustration": "meeting"
+  },
+  {
+   "title": "Advise yourself like a friend",
+   "body": "Across three experiments, people reasoned more wisely about a friend's problem than their own. Stepping back from their own problem closed the gap.",
+   "try": "Ask: what would I tell a friend in this exact spot?",
+   "source": "Grossmann & Kross, 2014, Psychological Science",
+   "illustration": "night"
+  },
+  {
+   "title": "Argue the other side",
+   "body": "Asking people to imagine the opposite result reduced biased judgment more than simply telling them to be fair and unbiased.",
+   "try": "Write two reasons your favorite option could be wrong.",
+   "source": "Lord, Lepper & Preston, 1984, J Personality and Social Psychology",
+   "illustration": "desk"
+  },
+  {
+   "title": "Ask what else the money could do",
+   "body": "When not buying was described as keeping the money for other purchases, fewer people chose to buy. We tend to forget what a purchase rules out.",
+   "try": "Before a big buy, name one thing this money could do instead.",
+   "source": "Frederick et al., 2009, J Consumer Research",
+   "illustration": "shelf"
+  },
+  {
+   "title": "Check the mood you're deciding in",
+   "body": "In a set of studies, fearful people saw more risk and chose safer options, while angry people saw less risk and chose more gambles.",
+   "try": "Angry or anxious? Note the decision and revisit it once you're calmer.",
+   "source": "Lerner & Keltner, 2001, J Personality and Social Psychology",
+   "illustration": "kitchen"
+  },
+  {
+   "title": "Regret hurts less than you predict",
+   "body": "Commuters expected narrowly missing a train to feel far worse than missing it by a lot. People who actually missed one felt less regret than predicted.",
+   "try": "Ask: if this goes wrong, what would I actually do next?",
+   "source": "Gilbert, Morewedge, Risen & Wilson, 2004, Psychological Science",
+   "illustration": "commute"
+  }
+ ],
+ "closing": {
+  "action": "Send this to the friend stuck on a big decision right now.",
+  "accent": ["decision"],
+  "kicker": "Save this for your next big decision",
+  "illustration": "park"
+ }
+}
